@@ -36,6 +36,11 @@ Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucu
   üretir (başlık ve alt kısım da o betikte). Sayfa düzeni değişince betik de güncellenir.
 - Metinler uygulamaların CLAUDE.md'lerindeki gerçek özelliklere ve ürün kararlarına dayanır (masaüstü ücretsiz, Pro tek
   seferlik ve ömür boyu, 60 gün deneme, mobil mağazalarda satış). Olmayan özellik yazılmaz; fiyat tutarı henüz yok.
-- İndirme ve mağaza bağlantıları henüz yok: Windows düğmesi "Yakında" olarak pasif. Mağaza rozetleri İhsan'ın verdiği
-  görsellerdir (`img/app-store.png`, `img/google-play.png`; mobil ve indir bölümünde), mağaza sayfası açılınca bağlanır.
+- `anasayfa.html` yayımlanmış ürün gibi yazılır (İhsan, 2026-12-10): masaüstü Windows ve Mac, mobil Google Play ve
+  App Store'da; sayfada "yakında" yoktur. Yayına çıkana dek `index.html` "Çok yakında" sayfasıdır.
+- İndirme: kurulum dosyaları sabit adla `www/indir/Gindeks-Windows.exe` ve `www/indir/Gindeks-Mac.dmg` (her sürümde
+  aynı ada kopyalanır, sayfa değişmez). Henüz yoklar.
+- Mağaza rozetleri İhsan'ın verdiği görsellerdir (`img/app-store.png`, `img/google-play.png`; mobil ve indir bölümünde).
+  Google Play adresi uygulama kimliğinden (`tr.gen.gercelman.gindeks`). App Store adresi şimdilik yer tutucu
+  (`https://apps.apple.com/app/gindeks`): uygulama App Store'a girince sayısal kimlikli gerçek adres iki rozete de yazılır.
 - Telif satırı uygulamalardakiyle aynı: "© 2026 İhsan Gerçelman. Tüm hakları saklıdır."
