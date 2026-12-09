@@ -193,3 +193,12 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
   .alt { flex-direction: column; }
   .telefon { width: 290px; }
 }
+
+/* Gizlilik politikası sayfası (gizlilik.html; metin gindeks/gizlilik.json'dan üretilir) */
+.metin { max-width: 760px; margin: 0 auto; padding: 56px 24px 96px; }
+.metin h1 { font-size: clamp(30px, 4vw, 42px); letter-spacing: -.5px; }
+.metin h2 { font-size: 22px; letter-spacing: 0; margin: 36px 0 8px; }
+.metin p { margin: 0 0 12px; }
+.metin .tarih { color: var(--soluk); margin: 8px 0 20px; }
+.metin .madde { padding-left: 18px; text-indent: -12px; }
+.alt a { color: inherit; text-decoration: underline; }
