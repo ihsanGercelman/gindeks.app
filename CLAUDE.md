@@ -1,7 +1,7 @@
 # Gindeks sitesi
 
 Gindeks masaüstü (`C:\_CC\Uygulamalar\gindeks`) ve Gindeks Mobil (`C:\_CC\Uygulamalar\gindeks-mobil`) uygulamalarını tanıtan
-web sitesi; hedef adres gindeks.app. Klasör `C:_CCYGULAMALARGINDEKS.APP`, GitHub deposu `ihsanGercelman/gindeks.app`.
+web sitesi; hedef adres gindeks.app. Klasör `C:\_CC\Uygulamalar\gindeks.app`, GitHub deposu `ihsanGercelman/gindeks.app`.
 Düz HTML/CSS/JS, derleme yok: `index.html`, `css/site.css`, `js/site.js`, `img/`.
 
 ## Tasarım (2026-12-09)
