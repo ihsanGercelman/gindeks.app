@@ -2,11 +2,15 @@
 
 Gindeks masaüstü (`C:\_CC\Uygulamalar\gindeks`) ve Gindeks Mobil (`C:\_CC\Uygulamalar\gindeks-mobil`) uygulamalarını tanıtan
 web sitesi; hedef adres gindeks.app. Klasör `C:\_CC\Uygulamalar\gindeks.app`, GitHub deposu `ihsanGercelman/gindeks.app`.
-Düz HTML/CSS/JS, derleme yok: `index.html`, `css/site.css`, `js/site.js`, `img/`.
+Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucuya kopyalar): `index.html`, `gizlilik.html`,
+`css/site.css`, `js/site.js`, `img/`. Proje dosyaları (bu dosya vb.) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS, derleme yok.
 
 ## Tasarım (2026-12-09)
-- Gindeks Mobil ile aynı tema: açık/beyaz zemin, yuvarlak köşeler, aynı renkler (mavi `#2d86f0`, açık mavi `#7fd6ff`,
-  lacivert `#0a2a6b`, altın `#f5a020`) ve aynı parlak mavi "Gindeks" yazısı (`.marka`).
+- Koyu tema (İhsan, 2026-12-09): bütün sayfaların zemini `#091f3c`, yazılar beyaz. Vurgu renkleri Gindeks Mobil'den
+  (mavi `#2d86f0`, açık mavi `#7fd6ff`, altın `#f5a020`); yuvarlak köşeler. Telefon çiziminin içi uygulamanın kendi açık
+  temasıdır (`.telefon-ekran` renkleri yerelde tanımlar).
+- Üst çubukta ve altta "Gindeks" yazısı İhsan'ın verdiği görseldir (`img/gindeks-yazi.png`, `.yazi-logo`); gizlilik gibi
+  bütün sayfalarda aynı. CSS'le çizilen `.marka` yalnız telefon çiziminde (uygulamadaki gibi) kalır.
 - Üst bant ve koyu kutular açılış panosundan (`img/pano.webp`, İhsan'ın verdiği tanıtım görseli): gece mavisi zemin,
   harita ızgarası, ince dalga çizgileri, altın yay. Panonun yalnız sağdaki görsel yığını gösterilir (yazılı yarısı kırpılır).
 - Üst banttaki "Gindeks / Görsel indeks" başlığı İhsan'ın verdiği görseldir (`img/baslik.webp`, saydam zeminli,
@@ -18,6 +22,8 @@ Düz HTML/CSS/JS, derleme yok: `index.html`, `css/site.css`, `js/site.js`, `img/
 - Terimler uygulamalarla aynı: arama sözü (söz), seçki, kurdele, indeksle, görsel, kişi.
 
 ## İçerik
+- `gizlilik.html` elle düzenlenmez: masaüstü deposundaki `gindeks/gizlilik.json`'dan `py -3 araclar/gizlilik_yay.py`
+  üretir (başlık ve alt kısım da o betikte). Sayfa düzeni değişince betik de güncellenir.
 - Metinler uygulamaların CLAUDE.md'lerindeki gerçek özelliklere ve ürün kararlarına dayanır (masaüstü ücretsiz, Pro tek
   seferlik ve ömür boyu, 60 gün deneme, mobil mağazalarda satış). Olmayan özellik yazılmaz; fiyat tutarı henüz yok.
 - İndirme ve mağaza bağlantıları henüz yok: düğmeler "Yakında" olarak pasif.
