@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gindeks — Görsel indeks</title>
+<meta name="description" content="Gindeks binlerce görseli bilgisayarındaki yapay zekâ ile indeksler; söz, kişi, yer ya da cümleyle bulursun. Masaüstünde ücretsiz, telefonunda cebinde.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="ust">
+  <a class="logo-baglanti" href="#"><img class="logo" src="img/icon.png" alt=""><span class="marka">Gindeks</span></a>
+  <nav>
+    <a href="#ozellikler">Özellikler</a>
+    <a href="#mobil">Mobil</a>
+    <a href="#fiyat">Fiyat</a>
+    <a href="#sss">SSS</a>
+  </nav>
+  <a class="dugme kucuk" href="#indir">İndir</a>
+</header>
+
+<section class="kahraman">
+  <div class="izgara-cizgi" aria-hidden="true"></div>
+  <svg class="dalga" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="kahraman-ic">
+    <div class="kahraman-yazi">
+      <img class="kahraman-simge" src="img/icon.png" alt="Gindeks simgesi">
+      <h1><span class="marka buyuk">Gindeks</span><span class="alt-baslik">Görsel indeks</span></h1>
+      <div class="altin-yay" aria-hidden="true"></div>
+      <p class="slogan">Yapay zekâ destekli indeksleme ve görsel arşiv yönetimi. Binlerce görselini bilgisayarında indeksler;
+        sonra söz, kişi, yer ya da bir cümleyle saniyede bulursun.</p>
+      <div class="dugmeler">
+        <a class="dugme" href="#indir">Windows için ücretsiz indir</a>
+        <a class="dugme cerceve" href="#mobil">Mobil uygulamayı gör</a>
+      </div>
+      <p class="not">Görsellerin bilgisayarından çıkmaz.</p>
+    </div>
+    <div class="kahraman-gorsel" aria-hidden="true">
+      <img src="img/pano.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<section id="ozellikler" class="bolum">
+  <div class="bolum-bas">
+    <span class="etiket">Masaüstü</span>
+    <h2>Arşivini tanıyan bir gezgin</h2>
+    <p>Gindeks klasörlerindeki görselleri tek tek inceler, ne gördüğünü yazar ve sana sormadan düzenler.</p>
+  </div>
+  <div class="ozellik-izgara">
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-yildizli"/></svg></div>
+      <h3>Yapay zekâ ile indeksleme</h3><p>Her görsele arama sözleri, başlık ve açıklama önerir. Model bilgisayarında çalışır; internete görsel gönderilmez.</p></article>
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-ara"/></svg></div>
+      <h3>Cümleyle arama</h3><p>“Doğum günü pastası üfleyen çocuklar” yaz, en uyan görseller başta gelsin. Birçok dilde çalışır.</p></article>
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-kisi"/></svg></div>
+      <h3>Kişiler</h3><p>Yüzleri bulur, aynı kişiyi bir araya toplar. Bir kez ad verirsin, bütün arşivde tanınır.</p></article>
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-konum"/></svg></div>
+      <h3>Yerler</h3><p>GPS bilgisini il, ilçe ve mekana çevirir; Galata Kulesi gibi ünlü yerleri GPS olmadan da tanır.</p></article>
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-benzer"/></svg></div>
+      <h3>Benzer görseller</h3><p>Bir görsele söz eklediğinde benzerlerini önerir; tek tıkla hepsine eklenir.</p></article>
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-secki"/></svg></div>
+      <h3>Seçkiler ve kurdeleler</h3><p>Görselleri seçkilerde topla, renkli kurdele ve yıldızlarla işaretle; kopyaları tek pulda gör.</p></article>
+  </div>
+
+  <div class="pencere" aria-hidden="true">
+    <div class="pencere-bar"><i></i><i></i><i></i><span>Gindeks</span></div>
+    <div class="pencere-govde">
+      <aside class="pencere-agac">
+        <b>Arama sözleri</b>
+        <span>Yerler</span><span class="ic">Türkiye</span><span class="ic2">İstanbul</span><span class="ic2">Muğla</span>
+        <span>Doğa</span><span class="ic">Deniz</span><span class="ic">Dağ</span>
+        <span>Etkinlik</span><span class="ic">Doğum günü</span>
+      </aside>
+      <div class="pencere-ana">
+        <div class="pencere-arama"><svg class="i"><use href="#i-ara"/></svg><span>gün batımında yelkenli</span></div>
+        <div class="pullar" id="pullar"></div>
+      </div>
+      <aside class="pencere-bilgi">
+        <div class="bilgi-resim" id="bilgiResim"></div>
+        <b>Akyaka, gün batımı</b>
+        <div class="yildizlar">★★★★<span>★</span></div>
+        <div class="cipler"><span>deniz</span><span>yelkenli</span><span>gün batımı</span><span>Muğla</span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="mobil" class="bolum zemin2">
+  <div class="iki-sutun">
+    <div class="telefon" aria-hidden="true">
+      <div class="telefon-ekran">
+        <div class="t-ust"><img src="img/icon.png" alt=""><span class="marka">Gindeks</span></div>
+        <div class="t-ara"><svg class="i"><use href="#i-ara"/></svg>Söz, kişi, yer ya da cümle ara…</div>
+        <div class="t-bolum">Kişiler</div>
+        <div class="t-kisiler">
+          <span style="background:#e9a06b">A</span><span style="background:#6f9bd1">M</span><span style="background:#c78fb0">E</span><span style="background:#7fb08a">C</span>
+        </div>
+        <div class="t-bolum">Seçkiler</div>
+        <div class="t-kartlar">
+          <span style="background:linear-gradient(135deg,#2d86f0,#0a2a6b)">Tatil<small>124 görsel</small></span>
+          <span style="background:linear-gradient(135deg,#f5a020,#d9622b)">Aile<small>86 görsel</small></span>
+        </div>
+        <div class="t-bolum">Son eklenenler</div>
+        <div class="t-izgara" id="telIzgara"></div>
+        <div class="t-nav"><b>Ana sayfa</b><span>Galeri</span><span>Kişiler</span><span>Seçkiler</span></div>
+      </div>
+    </div>
+    <div>
+      <span class="etiket">Mobil</span>
+      <h2>Bütün görsellerin, cebinde ve aranabilir</h2>
+      <p>Gindeks Mobil, bilgisayarındaki arşivinle aynı sözleri, kişileri ve seçkileri telefonuna getirir.</p>
+      <ul class="liste">
+        <li><b>Ev ağında eşitleme.</b> Telefon, bilgisayardaki Gindeks'e QR kodla bağlanır; görseller ev ağında indekslenir.</li>
+        <li><b>İki yönlü seçkiler.</b> Bilgisayarda yaptığın seçki telefonda, telefonda yaptığın bilgisayarda görünür.</li>
+        <li><b>İnternetsiz arama.</b> Bilgisayarın olmasa da telefonun kendi galerisinde cümleyle arar, benzer görselleri bulur.</li>
+      </ul>
+      <p class="not koyu">Mobil uygulama yakında App Store ve Google Play'de.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bolum">
+  <div class="bolum-bas">
+    <span class="etiket">Nasıl çalışır</span>
+    <h2>Üç adımda arşivin hazır</h2>
+  </div>
+  <ol class="adimlar">
+    <li><span>1</span><h3>İndir ve kur</h3><p>Gindeks'i bilgisayarına ücretsiz kur.</p></li>
+    <li><span>2</span><h3>Klasörlerini indeksle</h3><p>Görsel klasörlerini ve disklerini göster; Gindeks gerisini kendi yapar.</p></li>
+    <li><span>3</span><h3>Ara ve bul</h3><p>Bir söz, kişi ya da cümle yaz. Telefonunu da bağla, arşivin cebinde olsun.</p></li>
+  </ol>
+</section>
+
+<section class="bolum gizlilik">
+  <div class="gizlilik-kutu">
+    <div class="ozellik-simge buyuk"><svg class="i"><use href="#i-kilit"/></svg></div>
+    <div>
+      <h2>Görsellerin senin</h2>
+      <p>İndeksleme, yüz tanıma ve arama bilgisayarında yapılır; görsellerin hiçbir sunucuya yüklenmez.
+        Gindeks varsayılan olarak dosyalarına da dokunmaz: bilgiler kendi veritabanında durur, istersen dosyalara yazılır.</p>
+    </div>
+  </div>
+</section>
+
+<section id="fiyat" class="bolum zemin2">
+  <div class="bolum-bas">
+    <span class="etiket">Fiyat</span>
+    <h2>Masaüstü ücretsiz, Pro tek seferlik</h2>
+  </div>
+  <div class="fiyatlar">
+    <div class="fiyat">
+      <h3>Gindeks</h3>
+      <div class="tutar">Ücretsiz</div>
+      <p>Windows için masaüstü uygulaması.</p>
+      <ul><li>60 gün bütün özellikler açık</li><li>Aramada görsel sınırı yok</li><li>Mobil uygulama ücretsiz</li></ul>
+      <a class="dugme cerceve" href="#indir">İndir</a>
+    </div>
+    <div class="fiyat one">
+      <h3>Gindeks Pro</h3>
+      <div class="tutar">Tek seferlik</div>
+      <p>Ömür boyu; abonelik yok.</p>
+      <ul><li>Bütün özellikler sınırsız</li><li>Telefondan bir kez alınır</li><li>Lisans bilgisayarına da geçer</li></ul>
+      <span class="dugme pasif">Yakında</span>
+    </div>
+  </div>
+</section>
+
+<section id="sss" class="bolum">
+  <div class="bolum-bas"><span class="etiket">SSS</span><h2>Sık sorulanlar</h2></div>
+  <div class="sss">
+    <details><summary>İnternet bağlantısı gerekir mi?</summary>
+      <p>Yalnız ilk kullanımda yapay zekâ modellerini indirmek için. Sonrasında indeksleme ve arama internetsiz çalışır.</p></details>
+    <details><summary>Hangi dosyaları tanır?</summary>
+      <p>Yaygın görsel biçimlerinin yanında fotoğraf makinelerinin RAW dosyalarını ve videoları da indeksler.</p></details>
+    <details><summary>Harici disklerdeki görseller ne olur?</summary>
+      <p>Disk takılı değilken de bilgileri Gindeks'te durur ve aranabilir; disk takılınca görselin kendisi açılır.</p></details>
+    <details><summary>Mac sürümü var mı?</summary>
+      <p>Şimdilik Windows. Mac sürümü üzerinde çalışılıyor.</p></details>
+  </div>
+</section>
+
+<section id="indir" class="indir">
+  <img src="img/icon.png" alt="">
+  <h2>Gindeks'i bugün dene</h2>
+  <p>Ücretsiz indir, ilk klasörünü indeksle, aradığını bul.</p>
+  <span class="dugme pasif buyuk-dugme">Windows indirmesi yakında</span>
+</section>
+
+<footer class="alt">
+  <div><img src="img/icon.png" alt=""><span class="marka">Gindeks</span></div>
+  <p>© 2026 İhsan Gerçelman. Tüm hakları saklıdır.</p>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-ara" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></symbol>
+  <symbol id="i-yildizli" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/><path d="M16 3v4M14 5h4"/></symbol>
+  <symbol id="i-kisi" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c1-4 4-6 7.5-6s6.5 2 7.5 6"/></symbol>
+  <symbol id="i-konum" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-benzer" viewBox="0 0 24 24"><rect x="3" y="3" width="11" height="11" rx="2.5"/><rect x="10" y="10" width="11" height="11" rx="2.5"/></symbol>
+  <symbol id="i-secki" viewBox="0 0 24 24"><path d="M3.5 7.5A2.5 2.5 0 0 1 6 5h4l2 2.5h6a2.5 2.5 0 0 1 2.5 2.5v7.5A2.5 2.5 0 0 1 18 20H6a2.5 2.5 0 0 1-2.5-2.5z"/></symbol>
+  <symbol id="i-kilit" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+</svg>
+
+<script src="js/site.js"></script>
+</body>
+</html>
