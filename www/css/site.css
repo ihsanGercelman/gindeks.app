@@ -33,7 +33,7 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .ust nav { display: flex; gap: 26px; margin-left: auto; }
 .ust nav a { color: var(--yazi); font-size: 15px; }
 .ust nav a:hover { color: var(--mavi-acik); }
-.yazi-logo { height: 26px; width: auto; }
+.yazi-logo { height: 32px; width: auto; }
 
 /* Kahraman: açılış panosunun gece mavisi, harita çizgileri ve dalga */
 .kahraman { position: relative; overflow: hidden; color: #fff;
@@ -172,7 +172,7 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
   border-top: 1px solid var(--cizgi); color: var(--soluk); font-size: 14px; }
 .alt div { display: flex; align-items: center; gap: 8px; }
 .alt img { width: 28px; height: 28px; border-radius: 7px; }
-.alt .yazi-logo { height: 22px; width: auto; border-radius: 0; }
+.alt .yazi-logo { height: 28px; width: auto; border-radius: 0; }
 .alt p { margin: 0; }
 
 @media (max-width: 980px) {
