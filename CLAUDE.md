@@ -6,6 +6,15 @@ Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucu
 "Çok yakında" sayfası; İhsan, 2026-12-10), `anasayfa.html` (asıl ana sayfa, İhsan bununla dener), `gizlilik.html`,
 `css/site.css`, `js/site.js`, `img/`. Proje dosyaları (bu dosya vb.) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS, derleme yok.
 
+## Modeller (İhsan, 2026-12-10)
+- Masaüstü Gindeks benzerlik, cümleyle arama ve yüz tanıma modellerini `https://gindeks.app/modeller/`den indirir
+  (`ayar.MODEL_SITESI`). Dosyalar `www/modeller/` altında, uygulamanın yerel adlarıyla: `clip-vit-b32-gorsel.onnx`,
+  `clip-cok-dilli/{metin.onnx, tokenizer.json, katman.safetensors}`, `yuz-yunet-2023mar.onnx`, `yuz-sface-2021dec.onnx`;
+  lisansları `www/modeller/LISANSLAR.txt`.
+- Model dosyaları git'e konmaz (`metin.onnx` 135 MB, GitHub sınırı 100 MB): `py -3 araclar/modelleri_al.py` asıl
+  kaynaklarından indirip SHA-256 ile denetler. Model değişirse betikteki adres ve özet, uygulamadaki ad birlikte değişir.
+- Sunucuya `www/` kopyalanırken `modeller/` de gider; gitmezse yeni kurulumlarda modeller inmez.
+
 ## Tasarım (2026-12-09)
 - Koyu tema (İhsan, 2026-12-09): bütün sayfaların zemini `#091f3c`, yazılar beyaz. Vurgu renkleri Gindeks Mobil'den
   (mavi `#2d86f0`, açık mavi `#7fd6ff`, altın `#f5a020`); yuvarlak köşeler. Telefon çiziminin içi uygulamanın kendi açık

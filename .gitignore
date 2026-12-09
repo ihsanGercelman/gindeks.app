@@ -1,0 +1,5 @@
+# Model dosyaları git dışında (metin modeli GitHub sınırını aşar); araclar/modelleri_al.py indirir
+www/modeller/**/*.onnx
+www/modeller/**/*.json
+www/modeller/**/*.safetensors
+*.part
