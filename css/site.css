@@ -46,11 +46,11 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
   max-width: var(--genislik); margin: 0 auto; padding: 64px 24px 80px; }
 .kahraman-simge { width: 112px; height: 112px; border-radius: 28px; margin-bottom: 22px;
   box-shadow: 0 0 0 1px rgba(127,214,255,.35), 0 0 48px rgba(45,134,240,.65); }
-.kahraman h1 { display: flex; flex-direction: column; gap: 6px; }
-.marka.buyuk { font-size: clamp(54px, 7vw, 86px); -webkit-text-stroke: 2px var(--lacivert); filter: drop-shadow(0 0 18px rgba(127,214,255,.45)) drop-shadow(0 3px 0 rgba(0,0,0,.35)); }
-.alt-baslik { font-size: clamp(30px, 3.6vw, 44px); font-weight: 800; letter-spacing: -.5px; color: #f1f5fb; }
-.altin-yay { width: min(440px, 90%); height: 14px; margin: 14px 0 18px; border-top: 2.5px solid var(--altin); border-radius: 50% 50% 0 0 / 100% 100% 0 0;
-  filter: drop-shadow(0 0 6px rgba(245,160,32,.7)); }
+/* İhsan'ın verdiği başlık görseli (panodan); alttaki yarım "YZ Destekli…" satırı kırpılır, kenarlar zemine erir */
+.baslik-gorsel { width: min(520px, 100%); aspect-ratio: 805 / 322; overflow: hidden; margin: 0 0 22px;
+  --kenar: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent), linear-gradient(transparent, #000 6%, #000 92%, transparent);
+  mask-image: var(--kenar); mask-composite: intersect; -webkit-mask-image: var(--kenar); -webkit-mask-composite: source-in; }
+.baslik-gorsel img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .slogan { font-size: 18px; color: #c9d6ea; max-width: 520px; margin: 0 0 28px; }
 .dugmeler { display: flex; flex-wrap: wrap; gap: 12px; }
 .kahraman .dugme.cerceve { color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.5); }
