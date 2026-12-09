@@ -36,5 +36,6 @@ Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucu
   üretir (başlık ve alt kısım da o betikte). Sayfa düzeni değişince betik de güncellenir.
 - Metinler uygulamaların CLAUDE.md'lerindeki gerçek özelliklere ve ürün kararlarına dayanır (masaüstü ücretsiz, Pro tek
   seferlik ve ömür boyu, 60 gün deneme, mobil mağazalarda satış). Olmayan özellik yazılmaz; fiyat tutarı henüz yok.
-- İndirme ve mağaza bağlantıları henüz yok: düğmeler "Yakında" olarak pasif.
+- İndirme ve mağaza bağlantıları henüz yok: Windows düğmesi "Yakında" olarak pasif. Mağaza rozetleri İhsan'ın verdiği
+  görsellerdir (`img/app-store.png`, `img/google-play.png`; mobil ve indir bölümünde), mağaza sayfası açılınca bağlanır.
 - Telif satırı uygulamalardakiyle aynı: "© 2026 İhsan Gerçelman. Tüm hakları saklıdır."
