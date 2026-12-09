@@ -46,11 +46,9 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
   max-width: var(--genislik); margin: 0 auto; padding: 64px 24px 80px; }
 .kahraman-simge { width: 112px; height: 112px; border-radius: 28px; margin-bottom: 22px;
   box-shadow: 0 0 0 1px rgba(127,214,255,.35), 0 0 48px rgba(45,134,240,.65); }
-/* İhsan'ın verdiği başlık görseli (panodan); alttaki yarım "YZ Destekli…" satırı kırpılır, kenarlar zemine erir */
-.baslik-gorsel { width: min(520px, 100%); aspect-ratio: 805 / 322; overflow: hidden; margin: 0 0 22px;
-  --kenar: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent), linear-gradient(transparent, #000 6%, #000 92%, transparent);
-  mask-image: var(--kenar); mask-composite: intersect; -webkit-mask-image: var(--kenar); -webkit-mask-composite: source-in; }
-.baslik-gorsel img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+/* İhsan'ın verdiği saydam başlık görseli (altın yay dahil); koyu zeminde hafif mavi ışıltı */
+.baslik-gorsel { width: min(500px, 100%); margin: 0 0 22px; }
+.baslik-gorsel img { width: 100%; height: auto; filter: drop-shadow(0 0 22px rgba(127,214,255,.35)); }
 .slogan { font-size: 18px; color: #c9d6ea; max-width: 520px; margin: 0 0 28px; }
 .dugmeler { display: flex; flex-wrap: wrap; gap: 12px; }
 .kahraman .dugme.cerceve { color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.5); }

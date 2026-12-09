@@ -9,8 +9,8 @@ Düz HTML/CSS/JS, derleme yok: `index.html`, `css/site.css`, `js/site.js`, `img/
   lacivert `#0a2a6b`, altın `#f5a020`) ve aynı parlak mavi "Gindeks" yazısı (`.marka`).
 - Üst bant ve koyu kutular açılış panosundan (`img/pano.webp`, İhsan'ın verdiği tanıtım görseli): gece mavisi zemin,
   harita ızgarası, ince dalga çizgileri, altın yay. Panonun yalnız sağdaki görsel yığını gösterilir (yazılı yarısı kırpılır).
-- Üst banttaki "Gindeks / Görsel indeks" başlığı İhsan'ın verdiği görseldir (`img/baslik.png`, altın yay dahil); CSS ile
-  yeniden çizilmez. Alttaki yarım satır kırpılır, kenarlar zemine erir.
+- Üst banttaki "Gindeks / Görsel indeks" başlığı İhsan'ın verdiği görseldir (`img/baslik.webp`, saydam zeminli,
+  altın yay dahil); CSS ile yeniden çizilmez. Koyu zeminli eski sürüm üst bandın rengini tutmadığı için bırakıldı.
 - Simge `img/icon.png` (Gindeks Mobil `www/img/icon.png` ile aynı).
 - Masaüstü pencere ve telefon çizimleri gerçek ekran görüntüsü değil, CSS ile çizilir; küçük resimler Gindeks Mobil'in
   örnek arşivindeki `sahne()` ile koddan üretilir. Masaüstü çizimi uygulamanın görünüşüne uyar (koyu zemin, açık gri
