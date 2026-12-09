@@ -2,7 +2,8 @@
 
 Gindeks masaüstü (`C:\_CC\Uygulamalar\gindeks`) ve Gindeks Mobil (`C:\_CC\Uygulamalar\gindeks-mobil`) uygulamalarını tanıtan
 web sitesi; hedef adres gindeks.app. Klasör `C:\_CC\Uygulamalar\gindeks.app`, GitHub deposu `ihsanGercelman/gindeks.app`.
-Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucuya kopyalar): `index.html`, `gizlilik.html`,
+Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucuya kopyalar): `index.html` (şimdilik yalnız
+"Çok yakında" sayfası; İhsan, 2026-12-10), `anasayfa.html` (asıl ana sayfa, İhsan bununla dener), `gizlilik.html`,
 `css/site.css`, `js/site.js`, `img/`. Proje dosyaları (bu dosya vb.) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS, derleme yok.
 
 ## Tasarım (2026-12-09)

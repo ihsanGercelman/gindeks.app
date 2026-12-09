@@ -202,3 +202,13 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .metin .tarih { color: var(--soluk); margin: 8px 0 20px; }
 .metin .madde { padding-left: 18px; text-indent: -12px; }
 .alt a { color: inherit; text-decoration: underline; }
+
+/* Çok yakında sayfası (index.html): üst bandın zemini, ortada simge ve başlık */
+.yakinda-sayfa { min-height: 100vh; display: flex; flex-direction: column; }
+.yakinda { position: relative; flex: 1; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 64px 24px;
+  background: radial-gradient(ellipse at 50% 40%, #12306b 0%, var(--gece2) 45%, var(--zemin) 100%); }
+.yakinda .izgara-cizgi { mask-image: radial-gradient(ellipse at 50% 50%, #000 10%, transparent 70%); -webkit-mask-image: radial-gradient(ellipse at 50% 50%, #000 10%, transparent 70%); }
+.yakinda-ic { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.yakinda .baslik-gorsel { margin-bottom: 18px; }
+.yakinda-yazi { margin: 0 0 10px; font-size: clamp(28px, 4vw, 40px); font-weight: 800; letter-spacing: -.5px; color: var(--altin); }
+.yakinda .slogan { margin: 0; }
