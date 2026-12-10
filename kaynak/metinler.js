@@ -51,7 +51,7 @@ const METINLER = {
     'gr.arama': `Arama`,
     'gr.arama.m': `<li>Süzgeçler birlikte çalışır: klasör, söz, fotoğrafçı, objektif, odak uzaklığı, diyafram, enstantane, makine, dosya tipi, yıldız, görsel notları, GPS.</li><li>Benzerlerini bulma; bir görsele eklenen söz benzer görsellere de önerilir.</li><li>Klasörler izlenir: eklenen, silinen ya da değişen görseller kendiliğinden güncellenir.</li>`,
     'gr.duzen': `Düzen`,
-    'gr.duzen.m': `<li>Seçkiler sürükleyip bırakarak dolar ya da arama sözüne göre kendiliğinden dolabilir.</li><li>Yıldız (0–5) ve renkli görsel notları.</li><li>RAW+JPG çifti tek görsel olarak görünür.</li>`,
+    'gr.duzen.m': `<li>Seçkiler sürükleyip bırakarak dolar ya da arama sözüne göre kendiliğinden dolabilir.</li><li>Yıldız (0–5) ve renkli görsel notları.</li><li>İstenirse RAW+JPG çifti ve aynı dosyanın diğer türleri tek görsel olarak görünebilir.</li>`,
     'gr.bicim': `Biçimler`,
     'gr.bicim.m': `<li>JPG, TIFF, DNG, yaygın RAW'lar, HEIC, PNG, WEBP, AVIF, GIF, BMP, PSD ve videolar.</li><li>Renkler doğru gösterilir: Adobe RGB, ProPhoto, CMYK.</li>`,
 
@@ -161,7 +161,7 @@ const METINLER = {
     'gr.arama': `Search`,
     'gr.arama.m': `<li>Filters work together: folder, keyword, photographer, lens, focal length, aperture, shutter speed, camera, file type, stars, color labels, GPS.</li><li>Find similar images; a keyword added to one image is also suggested for similar ones.</li><li>Folders are watched: added, deleted or changed images are updated automatically.</li>`,
     'gr.duzen': `Organize`,
-    'gr.duzen.m': `<li>Fill collections by drag and drop, or let them fill themselves by keyword.</li><li>Stars (0–5) and color labels.</li><li>RAW+JPG pairs appear as a single image.</li>`,
+    'gr.duzen.m': `<li>Fill collections by drag and drop, or let them fill themselves by keyword.</li><li>Stars (0–5) and color labels.</li><li>If you like, RAW+JPG pairs and other formats of the same file can appear as a single image.</li>`,
     'gr.bicim': `Formats`,
     'gr.bicim.m': `<li>JPG, TIFF, DNG, common RAW formats, HEIC, PNG, WEBP, AVIF, GIF, BMP, PSD and videos.</li><li>Accurate colors: Adobe RGB, ProPhoto, CMYK.</li>`,
 
@@ -271,7 +271,7 @@ const METINLER = {
     'gr.arama': `Suche`,
     'gr.arama.m': `<li>Filter wirken zusammen: Ordner, Schlagwort, Fotograf, Objektiv, Brennweite, Blende, Belichtungszeit, Kamera, Dateityp, Sterne, Farbmarkierungen, GPS.</li><li>Ähnliche Bilder finden; ein Schlagwort, das du einem Bild gibst, wird auch ähnlichen Bildern vorgeschlagen.</li><li>Ordner werden beobachtet: hinzugefügte, gelöschte oder geänderte Bilder werden automatisch aktualisiert.</li>`,
     'gr.duzen': `Ordnen`,
-    'gr.duzen.m': `<li>Sammlungen füllen sich per Drag &amp; Drop oder automatisch nach Schlagwort.</li><li>Sterne (0–5) und Farbmarkierungen.</li><li>RAW+JPG-Paare erscheinen als ein Bild.</li>`,
+    'gr.duzen.m': `<li>Sammlungen füllen sich per Drag &amp; Drop oder automatisch nach Schlagwort.</li><li>Sterne (0–5) und Farbmarkierungen.</li><li>Auf Wunsch erscheinen RAW+JPG-Paare und andere Formate derselben Datei als ein Bild.</li>`,
     'gr.bicim': `Formate`,
     'gr.bicim.m': `<li>JPG, TIFF, DNG, gängige RAW-Formate, HEIC, PNG, WEBP, AVIF, GIF, BMP, PSD und Videos.</li><li>Farbtreue Anzeige: Adobe RGB, ProPhoto, CMYK.</li>`,
 
@@ -381,7 +381,7 @@ const METINLER = {
     'gr.arama': `Recherche`,
     'gr.arama.m': `<li>Les filtres se combinent : dossier, mot-clé, photographe, objectif, focale, ouverture, vitesse d'obturation, appareil, type de fichier, étoiles, étiquettes de couleur, GPS.</li><li>Recherche d'images similaires ; un mot-clé ajouté à une image est aussi proposé pour les images similaires.</li><li>Les dossiers sont surveillés : les images ajoutées, supprimées ou modifiées sont mises à jour automatiquement.</li>`,
     'gr.duzen': `Organisation`,
-    'gr.duzen.m': `<li>Les collections se remplissent par glisser-déposer ou automatiquement selon un mot-clé.</li><li>Étoiles (0–5) et étiquettes de couleur.</li><li>Les paires RAW+JPG apparaissent comme une seule image.</li>`,
+    'gr.duzen.m': `<li>Les collections se remplissent par glisser-déposer ou automatiquement selon un mot-clé.</li><li>Étoiles (0–5) et étiquettes de couleur.</li><li>Si vous le souhaitez, les paires RAW+JPG et les autres formats du même fichier peuvent apparaître comme une seule image.</li>`,
     'gr.bicim': `Formats`,
     'gr.bicim.m': `<li>JPG, TIFF, DNG, formats RAW courants, HEIC, PNG, WEBP, AVIF, GIF, BMP, PSD et vidéos.</li><li>Couleurs fidèles : Adobe RGB, ProPhoto, CMYK.</li>`,
 
@@ -491,7 +491,7 @@ const METINLER = {
     'gr.arama': `Búsqueda`,
     'gr.arama.m': `<li>Los filtros se combinan: carpeta, palabra clave, fotógrafo, objetivo, distancia focal, apertura, velocidad de obturación, cámara, tipo de archivo, estrellas, etiquetas de color, GPS.</li><li>Busca imágenes similares; una palabra clave añadida a una imagen también se sugiere para las similares.</li><li>Las carpetas se vigilan: las imágenes añadidas, borradas o modificadas se actualizan solas.</li>`,
     'gr.duzen': `Organización`,
-    'gr.duzen.m': `<li>Las colecciones se llenan arrastrando y soltando, o solas según una palabra clave.</li><li>Estrellas (0–5) y etiquetas de color.</li><li>Los pares RAW+JPG aparecen como una sola imagen.</li>`,
+    'gr.duzen.m': `<li>Las colecciones se llenan arrastrando y soltando, o solas según una palabra clave.</li><li>Estrellas (0–5) y etiquetas de color.</li><li>Si quieres, los pares RAW+JPG y otros formatos del mismo archivo pueden aparecer como una sola imagen.</li>`,
     'gr.bicim': `Formatos`,
     'gr.bicim.m': `<li>JPG, TIFF, DNG, formatos RAW habituales, HEIC, PNG, WEBP, AVIF, GIF, BMP, PSD y vídeos.</li><li>Colores fieles: Adobe RGB, ProPhoto, CMYK.</li>`,
 
@@ -601,7 +601,7 @@ const METINLER = {
     'gr.arama': `Ricerca`,
     'gr.arama.m': `<li>I filtri si combinano: cartella, parola chiave, fotografo, obiettivo, lunghezza focale, diaframma, tempo di scatto, fotocamera, tipo di file, stelle, etichette colore, GPS.</li><li>Trova immagini simili; una parola chiave aggiunta a un'immagine viene suggerita anche per quelle simili.</li><li>Le cartelle sono monitorate: le immagini aggiunte, eliminate o modificate si aggiornano da sole.</li>`,
     'gr.duzen': `Organizzazione`,
-    'gr.duzen.m': `<li>Le raccolte si riempiono con il trascinamento oppure da sole in base a una parola chiave.</li><li>Stelle (0–5) ed etichette colore.</li><li>Le coppie RAW+JPG appaiono come un'unica immagine.</li>`,
+    'gr.duzen.m': `<li>Le raccolte si riempiono con il trascinamento oppure da sole in base a una parola chiave.</li><li>Stelle (0–5) ed etichette colore.</li><li>Se vuoi, le coppie RAW+JPG e gli altri formati dello stesso file possono apparire come un'unica immagine.</li>`,
     'gr.bicim': `Formati`,
     'gr.bicim.m': `<li>JPG, TIFF, DNG, i RAW più diffusi, HEIC, PNG, WEBP, AVIF, GIF, BMP, PSD e video.</li><li>Colori fedeli: Adobe RGB, ProPhoto, CMYK.</li>`,
 
@@ -711,7 +711,7 @@ const METINLER = {
     'gr.arama': `Busca`,
     'gr.arama.m': `<li>Os filtros funcionam juntos: pasta, palavra-chave, fotógrafo, lente, distância focal, abertura, velocidade do obturador, câmera, tipo de arquivo, estrelas, etiquetas de cor, GPS.</li><li>Encontre imagens semelhantes; uma palavra-chave adicionada a uma imagem também é sugerida para as semelhantes.</li><li>As pastas são monitoradas: imagens adicionadas, excluídas ou alteradas são atualizadas automaticamente.</li>`,
     'gr.duzen': `Organização`,
-    'gr.duzen.m': `<li>As coleções são preenchidas arrastando e soltando, ou sozinhas por palavra-chave.</li><li>Estrelas (0–5) e etiquetas de cor.</li><li>Pares RAW+JPG aparecem como uma só imagem.</li>`,
+    'gr.duzen.m': `<li>As coleções são preenchidas arrastando e soltando, ou sozinhas por palavra-chave.</li><li>Estrelas (0–5) e etiquetas de cor.</li><li>Se quiser, pares RAW+JPG e outros formatos do mesmo arquivo podem aparecer como uma só imagem.</li>`,
     'gr.bicim': `Formatos`,
     'gr.bicim.m': `<li>JPG, TIFF, DNG, os RAW mais comuns, HEIC, PNG, WEBP, AVIF, GIF, BMP, PSD e vídeos.</li><li>Cores fiéis: Adobe RGB, ProPhoto, CMYK.</li>`,
 
@@ -821,7 +821,7 @@ const METINLER = {
     'gr.arama': `搜索`,
     'gr.arama.m': `<li>筛选条件可组合使用：文件夹、关键词、摄影师、镜头、焦距、光圈、快门速度、相机、文件类型、星级、颜色标签、GPS。</li><li>查找相似图片；给一张图片加上的关键词也会推荐给相似图片。</li><li>监视文件夹：新增、删除或修改的图片会自动更新。</li>`,
     'gr.duzen': `整理`,
-    'gr.duzen.m': `<li>合集可以拖放填充，也可以按关键词自动填充。</li><li>星级（0–5）和颜色标签。</li><li>RAW+JPG 成对文件显示为一张图片。</li>`,
+    'gr.duzen.m': `<li>合集可以拖放填充，也可以按关键词自动填充。</li><li>星级（0–5）和颜色标签。</li><li>可选择将 RAW+JPG 成对文件及同一文件的其他格式显示为一张图片。</li>`,
     'gr.bicim': `格式`,
     'gr.bicim.m': `<li>JPG、TIFF、DNG、常见 RAW、HEIC、PNG、WEBP、AVIF、GIF、BMP、PSD 以及视频。</li><li>色彩准确显示：Adobe RGB、ProPhoto、CMYK。</li>`,
 
