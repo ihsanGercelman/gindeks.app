@@ -72,7 +72,9 @@ Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucu
   Başka ürün adı (Photoshop, Lightroom, Bridge, Camera Raw…) geçmez; "popüler görsel düzenleyici yazılımlarla tam
   uyum" denir. Ortak veri klasörü ve çok kullanıcılı çalışma tanıtılmaz.
 - `anasayfa.html` yayımlanmış ürün gibi yazılır (İhsan, 2026-12-10): masaüstü Windows ve Mac, mobil Google Play ve
-  App Store'da; sayfada "yakında" yoktur. Yayına çıkana dek `index.html` "Çok yakında" sayfasıdır.
+  App Store'da; metinlerde "yakında" yoktur. Yayına çıkana dek `index.html` "Çok yakında" sayfasıdır.
+- Yayına dek (İhsan, 2026-12-10) indirme düğmeleri ve mağaza rozetleri "Çok yakında" panelini açar (`data-yakinda`
+  özniteliği, `#yakinda` paneli). Yayında öznitelik kaldırılır; bağlantılar zaten gerçek adreslerdedir.
 - İndirme: kurulum dosyaları sabit adla `www/indir/Gindeks-Windows.exe` ve `www/indir/Gindeks-Mac.dmg` (her sürümde
   aynı ada kopyalanır, sayfa değişmez). Henüz yoklar.
 - Mağaza rozetleri İhsan'ın verdiği görsellerdir (`img/app-store.png`, `img/google-play.png`; mobil ve indir bölümünde).
