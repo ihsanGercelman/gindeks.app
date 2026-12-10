@@ -207,6 +207,13 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .hiz-notu p { color: var(--soluk); margin: 0 0 10px; }
 .hiz-notu p:last-child { margin-bottom: 0; }
 
+/* Başa dön: bir ekran aşağı inince sağ altta görünür (site.js) */
+.basa-don { position: fixed; right: 20px; bottom: 20px; z-index: 20; width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  color: #fff; background: var(--mavi); box-shadow: 0 8px 24px rgba(0,0,0,.4); opacity: 0; visibility: hidden; transform: translateY(12px); transition: opacity .2s, transform .2s, visibility .2s; }
+.basa-don.gorunur { opacity: 1; visibility: visible; transform: none; }
+.basa-don:hover { background: #1f74da; }
+.basa-don svg { width: 22px; height: 22px; stroke-width: 2.2; }
+
 /* Çok yakında paneli */
 .yakinda-panel { width: min(400px, calc(100% - 48px)); padding: 36px 28px 28px; border: 1px solid var(--cizgi); border-radius: 28px; text-align: center;
   color: var(--yazi); background: radial-gradient(ellipse at 50% 0%, #12306b, var(--yuzey) 75%); box-shadow: 0 30px 80px rgba(0,0,0,.5); }

@@ -47,3 +47,11 @@ dalga.innerHTML = yollar;
 const yakinda = document.getElementById('yakinda');
 document.querySelectorAll('[data-yakinda]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); yakinda.showModal(); }));
 yakinda.addEventListener('click', e => { if (e.target === yakinda) yakinda.close(); });
+
+// Başa dön düğmesi bir ekran aşağı inilince görünür.
+const basaDon = document.querySelector('.basa-don');
+const basaDonGoster = () => basaDon.classList.toggle('gorunur', scrollY > innerHeight);
+addEventListener('scroll', basaDonGoster, { passive: true });
+// Adresteki bölüm işareti (#fiyat gibi) de silinir; yenileyince sayfa yine başta açılır.
+basaDon.addEventListener('click', e => { e.preventDefault(); history.replaceState(null, '', location.pathname); scrollTo({ top: 0, behavior: 'smooth' }); });
+basaDonGoster();

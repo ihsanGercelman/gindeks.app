@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /modeller/
+Disallow: /indir/
+
+Sitemap: https://gindeks.app/sitemap.xml

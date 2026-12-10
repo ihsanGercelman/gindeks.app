@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Şablon: data-m anahtarları kaynak/metinler.js'den doldurulur; node araclar/sayfalari_yay.js her dil için www/<dil>/ altına üretir. -->
+<title data-m="y.sayfa"></title>
+<meta name="description" data-m-content="y.tanim">
+<!-- SEO -->
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="yakinda-sayfa">
+<!-- Asıl site hazır olana dek yayımlanan sayfa; asıl ana sayfa anasayfa.html'de denenir. -->
+<main class="yakinda">
+  <div class="izgara-cizgi" aria-hidden="true"></div>
+  <select class="dil-secici yakinda-dil" data-m-aria-label="dil.sec"></select>
+  <div class="yakinda-ic">
+    <img class="kahraman-simge" src="img/icon.png" alt="">
+    <h1 class="baslik-gorsel"><img src="img/baslik.webp" data-m-alt="baslik"></h1>
+    <p class="yakinda-yazi" data-m="y.yakinda"></p>
+    <p class="slogan" data-m="y.slogan"></p>
+  </div>
+</main>
+<footer class="alt">
+  <div><img src="img/icon.png" alt=""><img class="yazi-logo" src="img/gindeks-yazi.webp" alt="Gindeks"></div>
+  <p><a href="gizlilik.html" data-m="gizlilik"></a> · <span data-m="telif"></span></p>
+</footer>
+<script src="js/dil.js"></script>
+</body>
+</html>

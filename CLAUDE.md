@@ -2,9 +2,11 @@
 
 Gindeks masaüstü (`C:\_CC\Uygulamalar\gindeks`) ve Gindeks Mobil (`C:\_CC\Uygulamalar\gindeks-mobil`) uygulamalarını tanıtan
 web sitesi; hedef adres gindeks.app. Klasör `C:\_CC\Uygulamalar\gindeks.app`, GitHub deposu `ihsanGercelman/gindeks.app`.
-Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucuya kopyalar): `index.html` (şimdilik yalnız
-"Çok yakında" sayfası; İhsan, 2026-12-10), `anasayfa.html` (asıl ana sayfa, İhsan bununla dener), `gizlilik.html`,
-`css/site.css`, `js/metinler.js` (bütün metinler), `js/dil.js`, `js/site.js`, `img/`. Proje dosyaları (bu dosya vb.) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS, derleme yok.
+Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucuya kopyalar). Sayfalar her dil için
+`www/<dil>/` altındadır: `index.html` (şimdilik yalnız "Çok yakında" sayfası; İhsan, 2026-12-10) ve `anasayfa.html`
+(asıl ana sayfa, İhsan bununla dener); kökteki `index.html` ve `anasayfa.html` ziyaretçiyi diline gönderir. Ayrıca
+`gizlilik.html`, `css/site.css`, `js/dil.js`, `js/site.js`, `img/`, `sitemap.xml`, `robots.txt`. Proje dosyaları (bu
+dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 
 ## Modeller (İhsan, 2026-12-10)
 - Masaüstü Gindeks benzerlik, cümleyle arama ve yüz tanıma modellerini `https://gindeks.app/modeller/`den indirir
@@ -26,6 +28,8 @@ Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucu
   harita ızgarası, ince dalga çizgileri, altın yay. Panonun yalnız sağdaki görsel yığını gösterilir (yazılı yarısı kırpılır).
 - Üst banttaki "Gindeks / Görsel indeks" başlığı İhsan'ın verdiği görseldir (`img/baslik.webp`, saydam zeminli,
   altın yay dahil); CSS ile yeniden çizilmez. Koyu zeminli eski sürüm üst bandın rengini tutmadığı için bırakıldı.
+- Ana sayfada bir ekran aşağı inilince sağ altta yuvarlak "Başa dön" düğmesi çıkar (İhsan, 2026-12-10; telefonda üst
+  menü gizli olduğu için özellikle gerekli); basınca adresteki bölüm işareti de silinir.
 - Simge `img/icon.png` (Gindeks Mobil `www/img/icon.png` ile aynı).
 - Masaüstü pencere ve telefon çizimleri gerçek ekran görüntüsü değil, CSS ile çizilir; küçük resimler Gindeks Mobil'in
   örnek arşivindeki `sahne()` ile koddan üretilir. Masaüstü çizimi uygulamanın görünüşüne uyar (koyu zemin, açık gri
@@ -38,10 +42,17 @@ Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucu
   Çince (basit). Site de yalnız bu dillerdedir; yeni dil ancak uygulamalara eklenince siteye eklenir.
 - Açılış dili: ziyaretçinin seçtiği (`localStorage` `gindeks-dil`), yoksa tarayıcı dili (ilk uyan tercih), o da 8'den
   biri değilse İngilizce. Geleneksel Çince (zh-TW/HK/Hant) basit Çince sayılmaz. Üst çubukta (çok yakında sayfasında
-  sağ üstte) dil seçici hep görünür.
-- Metinler tek yerde: `www/js/metinler.js` (`DILLER`, `METINLER`; her dilde bütün anahtarlar). Sayfalar metin
-  taşımaz, `data-m="anahtar"` (içerik) ve `data-m-<öznitelik>="anahtar"` (alt, content, aria-label) ile bağlanır;
-  `www/js/dil.js` doldurur. Yeni metin sekiz dile birden eklenir.
+  sağ üstte) dil seçici hep görünür. Bu seçimi kök sayfası yapar (`araclar/sayfalari_yay.js` içindeki yönlendirme).
+- Metinler tek yerde: `kaynak/metinler.js` (`DILLER`, `METINLER`; her dilde bütün anahtarlar). Şablonlar
+  (`kaynak/index.html`, `kaynak/anasayfa.html`) metin taşımaz, `data-m="anahtar"` (boş öğenin içeriği) ve
+  `data-m-<öznitelik>="anahtar"` (alt, content, aria-label, title) ile bağlanır. Yeni metin sekiz dile birden eklenir.
+- Sayfalar üretilir, elle düzenlenmez (SEO, İhsan 2026-12-10): şablon ya da metin değişince `node araclar/sayfalari_yay.js`
+  çalıştırılır ve çıktısı (`www/<dil>/`, kök sayfaları, `sitemap.xml`) birlikte commit edilir. Betik her dil için içi dolu
+  sayfa yazar (arama motorları JavaScript'siz görür): `lang`, başlık ve açıklama, `canonical`, sekiz dil ve x-default
+  `hreflang`, paylaşım önizlemesi (og/twitter; Türkçede yazılı `img/paylasim.jpg`, öbür dillerde yazısız
+  `img/paylasim-yazisiz.jpg`), ana sayfada uygulama bilgisi (schema.org SoftwareApplication, özellik listesi sayfadaki
+  başlıklardan). Eksik anahtar ya da doldurulmamış `data-m` betiği durdurur. Kök sayfaları İngilizce içerikli x-default'tur.
+- Dil seçici seçilen dili hatırlar ve o dildeki aynı sayfaya (aynı bölüme) geçer (`www/js/dil.js`).
 - Ana sayfada "8 dilde çalışır" kutusu: arayüz, yapay zekânın yazdığı başlık/açıklama/arama sözleri ve cümleyle arama
   bu dillerde çalışır; teknik ölçüm yazılmaz.
 - `gizlilik.html` şimdilik yalnız Türkçe (kaynağı `gizlilik.json` Türkçe); çevirisi ayrı iş. Başlık görseli
