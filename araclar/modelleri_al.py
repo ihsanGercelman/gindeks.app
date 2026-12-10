@@ -12,7 +12,9 @@ HEDEF = Path(__file__).resolve().parent.parent / "www" / "modeller"
 _HF = "https://huggingface.co/"
 _ZOO = "https://github.com/opencv/opencv_zoo/raw/main/models/"
 
-# yol (modeller/ altında, uygulamanın yerel adlarıyla aynı) → (kaynak, SHA-256)
+# yol (modeller/ altında, uygulamanın yerel adlarıyla aynı) → (kaynak, SHA-256). Uygulama (gindeks/indirme.py) aynı
+# listeyle önce siteden, olmazsa buradaki asıl kaynaktan indirir: model değişince ikisi birlikte değişir.
+# OllamaSetup.exe elle konur (git dışı); kurucu onu Ollama'nın kendi adresine ulaşamazsa kullanır
 MODELLER = {
     "clip-vit-b32-gorsel.onnx": (
         _HF + "Xenova/clip-vit-base-patch32/resolve/main/onnx/vision_model_quantized.onnx",

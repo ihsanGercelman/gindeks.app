@@ -3,3 +3,4 @@ www/modeller/**/*.onnx
 www/modeller/**/*.json
 www/modeller/**/*.safetensors
 *.part
+www/modeller/OllamaSetup.exe
