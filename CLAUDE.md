@@ -58,6 +58,11 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 - `gizlilik.html` şimdilik yalnız Türkçe (kaynağı `gizlilik.json` Türkçe); çevirisi ayrı iş. Başlık görseli
   (`img/baslik.webp`, "Görsel indeks") Türkçe bir görseldir, dillere göre sürümü yok (mağaza rozetleri dilden bağımsız).
 
+## Üç projenin bütünlüğü (İhsan, 2026-12-10, kural)
+- Gindeks, gindeks-mobil ve gindeks.app bir bütünün parçalarıdır ve tam uyumlu olmalıdır. Bu üç projeden birinde bir şey
+  istendiğinde diğer ikisine etkisine bakılır; gereken değişiklik üçünde birlikte yapılır (kod, protokol, metin, site) ve
+  üç depo birlikte commit + push edilir. Etkilenmeyen proje için bunu teslimde kısaca söylemek yeter.
+
 ## Gindeks Pro (İhsan, 2026-12-10; üç projede ortak, ayrıntı masaüstü CLAUDE.md'de)
 - Masaüstü ücretsiz; Pro tek seferlik, ömür boyu, yalnız mobil mağazalarda (App Store, Google Play) satılır, lisans
   masaüstüne geçer. Deneme 60 gün tam özellik, ilk indekslemeyle başlar.
@@ -68,6 +73,7 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
   Telefonda kendi galerisi, seçkileri, benzer görsel ve cihazda cümleyle arama her zaman ücretsiz.
 - Yalnız Pro: sınırsız görsel analiz ve yüz tanıma; Düzenleyicide kaydetme; otomatik yedekleme (İhsan, 2026-12-10; deneme bitince durur, elle yedekleme ve yedekten dönüş ücretsiz kalır); gösteri videosu; an geçişi (timelapse)
   videosu; yıldız izi görseli ve videosu; HDR; panorama; masaüstü–telefon bağlantısı.
+- Lisans tek bilgisayara bağlıdır, bilgisayar değişince telefondan taşınır (fiyat bölümünde belirtilir).
 - Telefon bağlantısı (İhsan, 2026-12-10): deneme (60 gün, ilk indekslemeyle başlar) bitince Pro'su olmayan telefon bilgisayara
   bağlanamaz; Pro'lu telefon bağlanır. Fiyat bölümündeki Pro listesinde bu belirtilir.
 - Sitede yeri fiyat bölümü (`fi.*`): Ücretsiz ve Pro listeleri bu karara uyar; karar değişince sekiz dilde birlikte güncellenir.
