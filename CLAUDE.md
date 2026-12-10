@@ -17,10 +17,11 @@ Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucu
 
 ## Tasarım (2026-12-09)
 - Koyu tema (İhsan, 2026-12-09): bütün sayfaların zemini `#091f3c`, yazılar beyaz. Vurgu renkleri Gindeks Mobil'den
-  (mavi `#2d86f0`, açık mavi `#7fd6ff`, altın `#f5a020`); yuvarlak köşeler. Telefon çiziminin içi uygulamanın kendi açık
-  temasıdır (`.telefon-ekran` renkleri yerelde tanımlar).
+  (mavi `#2d86f0`, açık mavi `#7fd6ff`, altın `#f5a020`); yuvarlak köşeler. Telefon çizimi Gindeks Mobil'in ana sayfasının birebir
+  kopyasıdır (İhsan, 2026-12-10): koyu renkleri (`.telefon-ekran` yerel değişkenleri), düzeni ve alt çubuk simgeleri
+  uygulamanınkiyle aynı; uygulamanın görünüşü değişince çizim de güncellenir.
 - Üst çubukta ve altta "Gindeks" yazısı İhsan'ın verdiği görseldir (`img/gindeks-yazi.webp`, `.yazi-logo`); gizlilik gibi
-  bütün sayfalarda aynı. CSS'le çizilen `.marka` yalnız telefon çiziminde (uygulamadaki gibi) kalır.
+  bütün sayfalarda ve telefon çiziminde (uygulamadaki gibi) aynı.
 - Üst bant ve koyu kutular açılış panosundan (`img/pano.webp`, İhsan'ın verdiği tanıtım görseli): gece mavisi zemin,
   harita ızgarası, ince dalga çizgileri, altın yay. Panonun yalnız sağdaki görsel yığını gösterilir (yazılı yarısı kırpılır).
 - Üst banttaki "Gindeks / Görsel indeks" başlığı İhsan'ın verdiği görseldir (`img/baslik.webp`, saydam zeminli,

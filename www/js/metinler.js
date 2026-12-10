@@ -66,7 +66,7 @@ const METINLER = {
 
     't.ara': `Söz, kişi, yer ya da cümle ara…`, 't.kisiler': `Kişiler`, 't.seckiler': `Seçkiler`,
     't.tatil': `Tatil<small>124 görsel</small>`, 't.aile': `Aile<small>86 görsel</small>`, 't.son': `Son eklenenler`,
-    't.nav': `<b>Ana sayfa</b><span>Galeri</span><span>Kişiler</span><span>Seçkiler</span>`,
+    't.ana': `Ana sayfa`, 't.galeri': `Galeri`, 't.bilgisayar': `Bilgisayar`, 't.tumu': `Tümü`, 't.gorsel': `60 görsel`,
 
     'mo.etiket': `Mobil`, 'mo.baslik': `Arşivin cebinde, aranabilir`,
     'mo.metin': `Gindeks Mobil, bilgisayarındaki arşivi telefonuna ve tabletine getirir: aynı sözler, kişiler ve seçkiler.`,
@@ -176,7 +176,7 @@ const METINLER = {
 
     't.ara': `Search a keyword, person, place or phrase…`, 't.kisiler': `People`, 't.seckiler': `Collections`,
     't.tatil': `Holiday<small>124 images</small>`, 't.aile': `Family<small>86 images</small>`, 't.son': `Recently added`,
-    't.nav': `<b>Home</b><span>Gallery</span><span>People</span><span>Collections</span>`,
+    't.ana': `Home`, 't.galeri': `Gallery`, 't.bilgisayar': `Computer`, 't.tumu': `All`, 't.gorsel': `60 images`,
 
     'mo.etiket': `Mobile`, 'mo.baslik': `Your archive in your pocket, searchable`,
     'mo.metin': `Gindeks Mobile brings the archive on your computer to your phone and tablet: the same keywords, people and collections.`,
@@ -286,7 +286,7 @@ const METINLER = {
 
     't.ara': `Schlagwort, Person, Ort oder Satz suchen…`, 't.kisiler': `Personen`, 't.seckiler': `Sammlungen`,
     't.tatil': `Urlaub<small>124 Bilder</small>`, 't.aile': `Familie<small>86 Bilder</small>`, 't.son': `Zuletzt hinzugefügt`,
-    't.nav': `<b>Start</b><span>Galerie</span><span>Personen</span><span>Sammlungen</span>`,
+    't.ana': `Start`, 't.galeri': `Galerie`, 't.bilgisayar': `Computer`, 't.tumu': `Alle`, 't.gorsel': `60 Bilder`,
 
     'mo.etiket': `Mobil`, 'mo.baslik': `Dein Archiv in der Tasche, durchsuchbar`,
     'mo.metin': `Gindeks Mobile bringt das Archiv von deinem Computer auf dein Smartphone und Tablet: dieselben Schlagwörter, Personen und Sammlungen.`,
@@ -396,7 +396,7 @@ const METINLER = {
 
     't.ara': `Rechercher un mot-clé, une personne, un lieu ou une phrase…`, 't.kisiler': `Personnes`, 't.seckiler': `Collections`,
     't.tatil': `Vacances<small>124 images</small>`, 't.aile': `Famille<small>86 images</small>`, 't.son': `Ajouts récents`,
-    't.nav': `<b>Accueil</b><span>Galerie</span><span>Personnes</span><span>Collections</span>`,
+    't.ana': `Accueil`, 't.galeri': `Galerie`, 't.bilgisayar': `Ordinateur`, 't.tumu': `Tout`, 't.gorsel': `60 images`,
 
     'mo.etiket': `Mobile`, 'mo.baslik': `Vos archives dans la poche, consultables`,
     'mo.metin': `Gindeks Mobile apporte les archives de votre ordinateur sur votre téléphone et votre tablette : les mêmes mots-clés, personnes et collections.`,
@@ -506,7 +506,7 @@ const METINLER = {
 
     't.ara': `Busca una palabra clave, persona, lugar o frase…`, 't.kisiler': `Personas`, 't.seckiler': `Colecciones`,
     't.tatil': `Vacaciones<small>124 imágenes</small>`, 't.aile': `Familia<small>86 imágenes</small>`, 't.son': `Añadidas recientemente`,
-    't.nav': `<b>Inicio</b><span>Galería</span><span>Personas</span><span>Colecciones</span>`,
+    't.ana': `Inicio`, 't.galeri': `Galería`, 't.bilgisayar': `Ordenador`, 't.tumu': `Todo`, 't.gorsel': `60 imágenes`,
 
     'mo.etiket': `Móvil`, 'mo.baslik': `Tu archivo en el bolsillo, listo para buscar`,
     'mo.metin': `Gindeks Mobile lleva el archivo de tu ordenador a tu teléfono y tableta: las mismas palabras clave, personas y colecciones.`,
@@ -616,7 +616,7 @@ const METINLER = {
 
     't.ara': `Cerca una parola chiave, persona, luogo o frase…`, 't.kisiler': `Persone`, 't.seckiler': `Raccolte`,
     't.tatil': `Vacanze<small>124 immagini</small>`, 't.aile': `Famiglia<small>86 immagini</small>`, 't.son': `Aggiunte di recente`,
-    't.nav': `<b>Home</b><span>Galleria</span><span>Persone</span><span>Raccolte</span>`,
+    't.ana': `Home`, 't.galeri': `Galleria`, 't.bilgisayar': `Computer`, 't.tumu': `Tutto`, 't.gorsel': `60 immagini`,
 
     'mo.etiket': `Mobile`, 'mo.baslik': `Il tuo archivio in tasca, ricercabile`,
     'mo.metin': `Gindeks Mobile porta l'archivio del tuo computer su telefono e tablet: le stesse parole chiave, persone e raccolte.`,
@@ -726,7 +726,7 @@ const METINLER = {
 
     't.ara': `Busque uma palavra-chave, pessoa, lugar ou frase…`, 't.kisiler': `Pessoas`, 't.seckiler': `Coleções`,
     't.tatil': `Férias<small>124 imagens</small>`, 't.aile': `Família<small>86 imagens</small>`, 't.son': `Adicionadas recentemente`,
-    't.nav': `<b>Início</b><span>Galeria</span><span>Pessoas</span><span>Coleções</span>`,
+    't.ana': `Início`, 't.galeri': `Galeria`, 't.bilgisayar': `Computador`, 't.tumu': `Tudo`, 't.gorsel': `60 imagens`,
 
     'mo.etiket': `Celular`, 'mo.baslik': `Seu acervo no bolso, pronto para buscar`,
     'mo.metin': `O Gindeks Mobile leva o acervo do seu computador para o seu celular e tablet: as mesmas palavras-chave, pessoas e coleções.`,
@@ -836,7 +836,7 @@ const METINLER = {
 
     't.ara': `搜索关键词、人物、地点或一句话…`, 't.kisiler': `人物`, 't.seckiler': `合集`,
     't.tatil': `度假<small>124 张图片</small>`, 't.aile': `家庭<small>86 张图片</small>`, 't.son': `最近添加`,
-    't.nav': `<b>首页</b><span>图库</span><span>人物</span><span>合集</span>`,
+    't.ana': `首页`, 't.galeri': `图库`, 't.bilgisayar': `电脑`, 't.tumu': `全部`, 't.gorsel': `60 张图片`,
 
     'mo.etiket': `手机`, 'mo.baslik': `图库随身带，随时可搜索`,
     'mo.metin': `Gindeks Mobile 把电脑上的图库带到你的手机和平板：同样的关键词、人物和合集。`,

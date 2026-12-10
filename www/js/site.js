@@ -24,7 +24,11 @@ document.getElementById('pullar').innerHTML = Array.from({ length: 15 }, (_, i) 
   (KURDELE[i] ? '<span class="kurdele" style="background:' + KURDELE[i] + '"></span>' : '') +
   (IGNE.includes(i) ? '<span class="igne"></span>' : '') + '</div>').join('');
 document.getElementById('bilgiResim').innerHTML = resim(4);
-document.getElementById('telIzgara').innerHTML = Array.from({ length: 6 }, (_, i) => resim(i + 3)).join('');
+// Telefon: Gindeks Mobil'in ana sayfası (seçki kapakları, konum ve video işaretli küçük resimler).
+const isaret = (sinif, simge, yazi) => '<em class="' + sinif + '"><svg class="i"><use href="#' + simge + '"/></svg>' + (yazi || '') + '</em>';
+document.querySelectorAll('#telSeckiler > span').forEach((kart, i) => kart.insertAdjacentHTML('afterbegin', resim([5, 1][i])));
+document.getElementById('telIzgara').innerHTML = Array.from({ length: 6 }, (_, i) => '<span>' + resim(i + 3) +
+  (i === 4 ? isaret('sure', 'i-oynat', '0:16') : '') + ([0, 4].includes(i) ? isaret('pin', 'i-konum') : '') + '</span>').join('');
 
 // Açılış panosundaki ses dalgası gibi ince çizgiler.
 const dalga = document.querySelector('.dalga');
