@@ -57,7 +57,7 @@ function seo(dil, s, kok) {
     const kalin = k => [...metin(dil, k).matchAll(/<b>(.*?)\.?<\/b>/g)].map(x => x[1]);
     const ozellikler = [
       ...Object.keys(METINLER[dil]).filter(k => /^oz\.[a-z]+$/.test(k) && !['oz.etiket', 'oz.baslik', 'oz.metin'].includes(k)).map(m),
-      ...['gz.veri', 'gz.yz', 'gz.internet'].map(m), ...kalin('ur.araclar.m'), ...kalin('mo.m')];
+      ...['gz.veri', 'gz.yz', 'gz.internet', 'gr.yedek'].map(m), ...kalin('ur.araclar.m'), ...kalin('mo.m')];
     const bilgi = {
       '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Gindeks',
       applicationCategory: 'MultimediaApplication', operatingSystem: 'Windows, macOS, Android, iOS',

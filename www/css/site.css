@@ -160,7 +160,7 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .gizlilik-maddeler p { font-size: 15px; margin-top: 8px; }
 
 /* Öne çıkanların altında gruplu kısa liste */
-.gruplar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 40px; }
+.gruplar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 40px; }
 .gruplar h3 { font-size: 16px; color: var(--mavi-acik); margin-bottom: 8px; }
 .gruplar ul { margin: 0; padding-left: 18px; color: var(--soluk); font-size: 15px; display: flex; flex-direction: column; gap: 6px; }
 
@@ -244,6 +244,7 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
   .iki-kutu { grid-template-columns: 1fr; }
   .gereksinimler { grid-template-columns: 1fr 1fr; }
 }
+@media (max-width: 1100px) { .gruplar { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 760px) { .gruplar { grid-template-columns: 1fr; } }
 @media (max-width: 640px) {
   .ozellik-izgara, .adimlar, .fiyatlar { grid-template-columns: 1fr; }
