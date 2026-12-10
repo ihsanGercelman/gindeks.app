@@ -66,7 +66,7 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 - Ücretsiz (deneme sonrası da): hızlı indeksleme, klasör izleme; görsel analiz ve yüz tanıma günde 10 görsel; arama
   (söz, cümle, benzer); seçki, yıldız, görsel notları, not; elle düzenleme; dosyaya yazma; dışa aktarma; ekranda gösteri.
   Telefonda kendi galerisi, seçkileri, benzer görsel ve cihazda cümleyle arama her zaman ücretsiz.
-- Yalnız Pro: sınırsız görsel analiz ve yüz tanıma; Düzenleyicide kaydetme; gösteri videosu; an geçişi (timelapse)
+- Yalnız Pro: sınırsız görsel analiz ve yüz tanıma; Düzenleyicide kaydetme; otomatik yedekleme (İhsan, 2026-12-10; deneme bitince durur, elle yedekleme ve yedekten dönüş ücretsiz kalır); gösteri videosu; an geçişi (timelapse)
   videosu; yıldız izi görseli ve videosu; HDR; panorama; masaüstü–telefon bağlantısı.
 - Sitede yeri fiyat bölümü (`fi.*`): Ücretsiz ve Pro listeleri bu karara uyar; karar değişince sekiz dilde birlikte güncellenir.
 
