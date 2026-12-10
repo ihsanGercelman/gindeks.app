@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Üretilen dosya: kaynak/index.html ve kaynak/metinler.js'den node araclar/sayfalari_yay.js; elle düzenlenmez. -->
-<title>Gindeks — Coming soon</title>
-<meta name="description" content="Gindeks: AI-powered indexing and image archive management. Coming soon.">
+<title>Gindeks — Visual index</title>
+<meta name="description" content="Gindeks indexes thousands of images with AI that runs on your own computer; find them by keyword, person, place or a phrase. No data ever leaves your computer, and no internet connection is needed to work.">
 <link rel="canonical" href="https://gindeks.app/en/">
 <link rel="alternate" hreflang="tr" href="https://gindeks.app/tr/">
 <link rel="alternate" hreflang="en" href="https://gindeks.app/en/">
@@ -18,8 +18,8 @@
 <link rel="alternate" hreflang="x-default" href="https://gindeks.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Gindeks">
-<meta property="og:title" content="Gindeks — Coming soon">
-<meta property="og:description" content="Gindeks: AI-powered indexing and image archive management. Coming soon.">
+<meta property="og:title" content="Gindeks — Visual index">
+<meta property="og:description" content="Gindeks indexes thousands of images with AI that runs on your own computer; find them by keyword, person, place or a phrase. No data ever leaves your computer, and no internet connection is needed to work.">
 <meta property="og:url" content="https://gindeks.app/en/">
 <meta property="og:image" content="https://gindeks.app/img/paylasim-yazisiz.jpg">
 <meta property="og:locale" content="en_US">
@@ -31,25 +31,298 @@
 <meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Gindeks","applicationCategory":"MultimediaApplication","operatingSystem":"Windows, macOS, Android, iOS","description":"Gindeks indexes thousands of images with AI that runs on your own computer; find them by keyword, person, place or a phrase. No data ever leaves your computer, and no internet connection is needed to work.","url":"https://gindeks.app/en/","image":"https://gindeks.app/img/icon.png","inLanguage":"en","featureList":["Tags thousands of images by itself","Search with a phrase","People","Places","Finds copies across disks","Flexible external disks","No data goes out","AI on your computer","No internet needed","Backup","HDR","Panorama","Star trail photo","Star trail and timelapse videos","Slideshow videos","Browse and search","Connected without the cloud","Your phone's images get indexed too","Two-way collections","Useful without a computer, too"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <link rel="icon" href="../img/icon.png">
 <link rel="stylesheet" href="../css/site.css">
 </head>
-<body class="yakinda-sayfa">
-<!-- Asıl site hazır olana dek yayımlanan sayfa; asıl ana sayfa anasayfa.html'de denenir. -->
-<main class="yakinda">
+<body>
+
+<header class="ust">
+  <a class="logo-baglanti" href="#"><img class="logo" src="../img/icon.png" alt=""><img class="yazi-logo" src="../img/gindeks-yazi.webp" alt="Gindeks"></a>
+  <nav>
+    <a href="#gizlilik">Privacy</a>
+    <a href="#ozellikler">Features</a>
+    <a href="#mobil">Mobile</a>
+    <a href="#fiyat">Pricing</a>
+    <a href="#sss">FAQ</a>
+    <a href="#gereksinimler">Requirements</a>
+  </nav>
+  <select class="dil-secici" aria-label="Language"><option value="tr">Türkçe</option><option value="en" selected>English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="pt">Português</option><option value="zh">简体中文</option></select>
+  <a class="dugme kucuk" href="#indir">Download</a>
+</header>
+
+<section class="kahraman">
   <div class="izgara-cizgi" aria-hidden="true"></div>
-  <select class="dil-secici yakinda-dil" aria-label="Language"><option value="tr">Türkçe</option><option value="en" selected>English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option><option value="pt">Português</option><option value="zh">简体中文</option></select>
-  <div class="yakinda-ic">
-    <img class="kahraman-simge" src="../img/icon.png" alt="">
-    <h1 class="baslik-gorsel"><img src="../img/baslik.webp" alt="Gindeks — Visual index"></h1>
-    <p class="yakinda-yazi">Coming soon</p>
-    <p class="slogan">AI-powered indexing and image archive management.</p>
+  <svg class="dalga" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="kahraman-ic">
+    <div class="kahraman-yazi">
+      <img class="kahraman-simge" src="../img/icon.png" alt="Gindeks icon">
+      <h1 class="baslik-gorsel"><img src="../img/baslik.webp" alt="Gindeks — Visual index"></h1>
+      <p class="slogan">AI running on your computer tags thousands of your images by itself; then you find any of them in seconds by keyword, person, place or a phrase. No data ever leaves your computer.</p>
+      <div class="dugmeler">
+        <a class="dugme" href="#indir">Download free</a>
+        <a class="dugme cerceve" href="#mobil">Mobile app</a>
+      </div>
+      <p class="not">Windows · Mac · Android · iOS — no cloud, no subscription.</p>
+    </div>
+    <div class="kahraman-gorsel" aria-hidden="true">
+      <img src="../img/pano.webp" alt="">
+    </div>
   </div>
-</main>
+</section>
+
+<section id="gizlilik" class="bolum gizlilik">
+  <div class="gizlilik-kutu">
+    <div class="gizlilik-bas">
+      <div class="ozellik-simge buyuk"><svg class="i"><use href="#i-kilit"/></svg></div>
+      <div>
+        <h2>Everything stays on your computer</h2>
+        <p>Your images, their details and your searches stay with you. No cloud, no subscription, no paid services.</p>
+      </div>
+    </div>
+    <div class="gizlilik-maddeler">
+      <div><h3>No data goes out</h3><p>No image, detail or search is ever sent to a server.</p></div>
+      <div><h3>AI on your computer</h3><p>Image analysis, face recognition and search models run locally on your computer.</p></div>
+      <div><h3>No internet needed</h3><p>Indexing, image analysis, face recognition, search and place names all work offline. The models download once during setup.</p></div>
+      <div><h3>Your files stay untouched</h3><p>Writing details into files is off by default, and you can lock any folder against writing altogether.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="ozellikler" class="bolum">
+  <div class="bolum-bas">
+    <span class="etiket">Desktop</span>
+    <h2>A browser that knows your archive</h2>
+    <p>No more tagging by hand: Gindeks looks at your images one by one, writes down what it sees and brings you what you are looking for.</p>
+  </div>
+  <div class="ozellik-izgara">
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-yildizli"/></svg></div>
+      <h3>Tags thousands of images by itself</h3><p>It writes a title, a description and keywords for every image, in about 3 seconds per image. It uses your archive's own vocabulary and gives the same thing the same keyword.</p></article>
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-ara"/></svg></div>
+      <h3>Search with a phrase</h3><p>Just type “dog running on the beach”. Keywords are arranged in a tree; you can define synonyms and corrections for misspellings.</p></article>
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-kisi"/></svg></div>
+      <h3>People</h3><p>Face recognition groups the images of the same person. Name them once and every image of that person is found. People can be merged and split.</p></article>
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-konum"/></svg></div>
+      <h3>Places</h3><p>Images with GPS fall into place as country › region › district › neighborhood; landmarks such as mosques, castles, museums and ruins are recognized by name. Famous places are recognized even without GPS.</p></article>
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-benzer"/></svg></div>
+      <h3>Finds copies across disks</h3><p>The same image in different folders and disks appears as a single thumbnail, with shared details.</p></article>
+    <article class="ozellik"><div class="ozellik-simge"><svg class="i"><use href="#i-disk"/></svg></div>
+      <h3>Flexible external disks</h3><p>Images on disks that are not plugged in can still be searched and browsed. Records stay intact even if a disk comes back under another drive letter, and moved folders take their details with them.</p></article>
+  </div>
+
+  <div class="pencere" aria-hidden="true">
+    <div class="pencere-bar"><i></i><i></i><i></i><span>Gindeks</span></div>
+    <div class="pencere-govde">
+      <aside class="pencere-agac">
+        <b>Keywords</b>
+        <span>Places</span><span class="ic">Türkiye</span><span class="ic2">İstanbul</span><span class="ic2">Muğla</span>
+        <span>Nature</span><span class="ic">Sea</span><span class="ic">Mountain</span>
+        <span>Events</span><span class="ic">Birthday</span>
+      </aside>
+      <div class="pencere-ana">
+        <div class="pencere-arama"><svg class="i"><use href="#i-ara"/></svg><span>sailboat at sunset</span></div>
+        <div class="pullar" id="pullar"></div>
+      </div>
+      <aside class="pencere-bilgi">
+        <div class="bilgi-resim" id="bilgiResim"></div>
+        <b>Akyaka, sunset</b>
+        <div class="yildizlar">★★★★<span>★</span></div>
+        <div class="cipler"><span>sea</span><span>sailboat</span><span>sunset</span><span>Muğla</span></div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="gruplar">
+    <div><h3>Search</h3><ul><li>Filters work together: folder, keyword, photographer, lens, focal length, aperture, shutter speed, camera, file type, stars, color labels, GPS.</li><li>Find similar images; a keyword added to one image is also suggested for similar ones.</li><li>Folders are watched: added, deleted or changed images are updated automatically.</li></ul></div>
+    <div><h3>Organize</h3><ul><li>Fill collections by drag and drop, or let them fill themselves by keyword.</li><li>Stars (0–5) and color labels.</li><li>If you like, RAW+JPG pairs and other formats of the same file can appear as a single image.</li></ul></div>
+    <div><h3>Formats</h3><ul><li>JPG, TIFF, DNG, common RAW formats, HEIC, PNG, WEBP, AVIF, GIF, BMP, PSD and videos.</li><li>Accurate colors: Adobe RGB, ProPhoto, CMYK.</li></ul></div>
+    <div><h3>Backup</h3><ul><li>With Gindeks Pro, the database, definitions and settings are backed up on exit to the location you choose, as often as you choose.</li><li>Old backups are deleted after the period you choose; the newest ones always stay.</li><li>Manual backup and restoring from a backup can always be used.</li></ul></div>
+  </div>
+</section>
+
+<section id="uret" class="bolum zemin2">
+  <div class="bolum-bas">
+    <span class="etiket">Edit and create</span>
+    <h2>Fully compatible with popular image editors</h2>
+    <p>Your original is never altered. Popular image editing software opens the edits you make in Gindeks exactly the same way.</p>
+  </div>
+  <div class="iki-kutu">
+    <div class="kutu">
+      <div class="ozellik-simge"><svg class="i"><use href="#i-ayar"/></svg></div>
+      <h3>Editing</h3>
+      <div class="cipler acik"><span>White balance</span><span>Exposure</span><span>Contrast</span><span>Highlights</span><span>Shadows</span><span>Texture</span><span>Clarity</span><span>Vibrance</span><span>Saturation</span><span>Color mixer</span><span>Vignette</span><span>Perspective correction</span><span>Rotate</span><span>Crop</span></div>
+      <ul class="liste"><li><b>The original stays intact.</b> Settings are written to standard editing fields.</li><li><b>Batch editing.</b> Paste one edit onto many images at once, compare before and after, and export as JPEG, PNG, TIFF or WebP.</li><li><b>Shared details.</b> Stars, color labels and keywords are written to standard fields (XMP, IPTC), so popular image software sees the same details. RAW files themselves are never touched.</li></ul>
+    </div>
+    <div class="kutu">
+      <div class="ozellik-simge"><svg class="i"><use href="#i-video"/></svg></div>
+      <h3>Creative tools</h3>
+      <ul class="liste"><li><b>HDR.</b> Merges different exposures into one image.</li><li><b>Panorama.</b> Stitches overlapping images into one wide image.</li><li><b>Star trail photo.</b> Creates a continuous star trail from frames shot one after another at night.</li><li><b>Star trail and timelapse videos.</b> From HD to 8K.</li><li><b>Slideshow videos.</b> With title and closing images, music and transitions; landscape, portrait or square. Also plays as a full-screen slideshow.</li></ul>
+      <p class="kutu-not">Long tasks run in the background: you can create a video or a panorama while indexing continues.</p>
+    </div>
+  </div>
+</section>
+
+<section id="mobil" class="bolum">
+  <div class="iki-sutun">
+    <div class="telefon" aria-hidden="true">
+      <div class="telefon-ekran">
+        <div class="t-ust"><img src="../img/icon.png" alt=""><img class="t-yazi" src="../img/gindeks-yazi.webp" alt=""><span>60 images</span></div>
+        <div class="t-ara"><svg class="i"><use href="#i-ara"/></svg><span>Search a keyword, person, place or phrase…</span></div>
+        <div class="t-bolum"><b>People</b><span>All</span></div>
+        <div class="t-kisiler">
+          <span><i style="background:#e9a06b">A</i>Ayşe</span><span><i style="background:#6f9bd1">M</i>Mehmet</span><span><i style="background:#c78fb0">E</i>Elif</span><span><i style="background:#7fb08a">C</i>Can</span>
+        </div>
+        <div class="t-bolum"><b>Collections</b><span>All</span></div>
+        <div class="t-kartlar" id="telSeckiler"><span><b>Holiday<small>124 images</small></b></span><span><b>Family<small>86 images</small></b></span></div>
+        <div class="t-bolum"><b>Recently added</b><span>All</span></div>
+        <div class="t-izgara" id="telIzgara"></div>
+        <div class="t-nav">
+          <b><svg class="i"><use href="#t-ana"/></svg><span>Home</span></b><span><svg class="i"><use href="#t-galeri"/></svg><span>Gallery</span></span><span><svg class="i"><use href="#t-kisiler"/></svg><span>People</span></span><span><svg class="i"><use href="#t-secki"/></svg><span>Collections</span></span><span><svg class="i"><use href="#t-bilgisayar"/></svg><span>Computer</span></span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <span class="etiket">Mobile</span>
+      <h2>Your archive in your pocket, searchable</h2>
+      <p>Gindeks Mobile brings the archive on your computer to your phone and tablet: the same keywords, people and collections.</p>
+      <ul class="liste"><li><b>Browse and search.</b> Browse your archive on your phone; search by keyword, person or phrase.</li><li><b>Connected without the cloud.</b> Your phone connects to Gindeks on your computer with a QR code; there is no server in between and data travels only over your home network.</li><li><b>Your phone's images get indexed too.</b> Your computer indexes them over your home network and sends the keywords and people back to your phone.</li><li><b>Two-way collections.</b> A collection made on your computer shows up on your phone, and one made on your phone shows up on your computer.</li><li><b>Useful without a computer, too.</b> It searches your phone's own gallery with a phrase and finds similar images; the search runs on the phone.</li></ul>
+      <div class="magazalar"><a data-yakinda href="https://apps.apple.com/app/gindeks"><img src="../img/app-store.png" alt="Download on the App Store"></a><a data-yakinda href="https://play.google.com/store/apps/details?id=tr.gen.gercelman.gindeks"><img src="../img/google-play.png" alt="Get it on Google Play"></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="bolum zemin2">
+  <div class="bolum-bas">
+    <span class="etiket">Easy start</span>
+    <h2>Your archive is ready in three steps</h2>
+  </div>
+  <ol class="adimlar">
+    <li><span>1</span><h3>Download and install</h3><p>A single installer, no administrator rights needed. The required models download automatically after setup.</p></li>
+    <li><span>2</span><h3>Show your folders</h3><p>A short first-run wizard guides you. Quick indexing gets you browsing within seconds.</p></li>
+    <li><span>3</span><h3>Search and find</h3><p>Type a keyword, a person or a phrase. Connect your phone too, and carry your archive in your pocket.</p></li>
+  </ol>
+  <!-- Desteklenen 8 dil (İhsan, 2026-12-10); dil adları js/metinler.js'deki DILLER'den -->
+  <div class="hiz-notu diller">
+    <div class="ozellik-simge buyuk"><svg class="i"><use href="#i-dil"/></svg></div>
+    <div>
+      <h3>Works in 8 languages</h3>
+      <p>The interface, the titles, descriptions and keywords written by the AI, and phrase search all work in these languages. Gindeks opens in the language of your computer or phone; if it is not one of them, in English. You can change the language in the preferences at any time.</p>
+      <div class="cipler acik dil-adlari"><span>Türkçe</span><span>English</span><span>Deutsch</span><span>Français</span><span>Español</span><span>Italiano</span><span>Português</span><span>简体中文</span></div>
+    </div>
+  </div>
+  <p class="not orta">Choose from four themes.</p>
+</section>
+
+<section id="fiyat" class="bolum">
+  <div class="bolum-bas">
+    <span class="etiket">Pricing</span>
+    <h2>Desktop is free, Pro is a one-time purchase</h2>
+  </div>
+  <div class="fiyatlar">
+    <div class="fiyat">
+      <h3>Gindeks</h3>
+      <div class="tutar">Free</div>
+      <p>Desktop app for Windows and Mac.</p>
+      <ul><li>All features open during the 60-day trial; the period starts with indexing</li><li>After 60 days, these remain free: indexing, folder watching, keyword, phrase and similar-image search, collections, stars and color labels, editing titles, keywords and people by hand, writing to files, exporting, on-screen slideshows.</li><li>Image analysis and face recognition are limited to 10 images a day</li><li>Finished analyses, people and collections are never locked</li><li>On your phone, phrase search and similar images in your own gallery can always be used</li></ul>
+      <a class="dugme cerceve" href="#indir">Download</a>
+    </div>
+    <div class="fiyat one">
+      <h3>Gindeks Pro</h3>
+      <div class="tutar">One-time</div>
+      <p>Lifetime; no subscription.</p>
+      <ul><li>Unlimited image analysis and face recognition; the rest picks up where it left off</li><li>Saving edits</li><li>Automatic backups</li><li>HDR, panorama, star trail photo; star trail, timelapse and slideshow videos</li><li>Phone connection: archive search, indexing your phone, collection sync</li><li>Bought once on your phone; the license carries over to your computer</li></ul>
+      <a class="dugme" href="#mobil">Buy in the mobile app</a>
+    </div>
+  </div>
+</section>
+
+<section id="sss" class="bolum zemin2">
+  <div class="bolum-bas"><span class="etiket">FAQ</span><h2>Frequently asked questions</h2></div>
+  <div class="sss">
+    <details><summary>Are my images sent anywhere?</summary><p>No. The AI runs on your computer; images, their details and your searches never leave it. The connection to your phone also stays on your home network.</p></details>
+    <details><summary>Do I need an internet connection?</summary><p>Not to work. The models download once during setup; after that, indexing, image analysis, face recognition, search and place names work offline. Only showing an image on a map needs the internet.</p></details>
+    <details><summary>Will my files change?</summary><p>Not unless you want them to: details are kept in Gindeks's own database, and writing into files is off by default. Deleted images go to the Recycle Bin or the Trash. With Gindeks Pro, the database is backed up to another disk automatically on exit.</p></details>
+    <details><summary>What about images on external disks?</summary><p>Even when the disk is not plugged in, their details stay in Gindeks and can be searched and browsed; once the disk is plugged in, the image itself opens.</p></details>
+    <details><summary>Which devices does it run on?</summary><p>Gindeks for desktop runs on Windows and Mac, and Gindeks Mobile on Android and iOS phones and tablets. See <a href="#gereksinimler">System requirements</a> for details.</p></details>
+  </div>
+</section>
+
+<section id="gereksinimler" class="bolum">
+  <div class="bolum-bas">
+    <span class="etiket">System requirements</span>
+    <h2>Which devices does it run on?</h2>
+  </div>
+  <div class="gereksinimler">
+    <div class="gereksinim"><h3>Windows</h3><dl><dt>System</dt><dd>Windows 10 (22H2) or Windows 11, 64-bit</dd><dt>Processor</dt><dd>64-bit (x64); 4 cores or more recommended</dd><dt>Memory</dt><dd>At least 8 GB; 16 GB recommended for image analysis</dd><dt>Graphics card</dt><dd>An NVIDIA or AMD graphics card with 8 GB of memory or more is recommended for image analysis</dd><dt>Disk</dt><dd>~1 GB for the program and models, ~10 GB more for image analysis, plus your archive's thumbnails</dd></dl></div>
+    <div class="gereksinim"><h3>Mac</h3><dl><dt>System</dt><dd>macOS 14 Sonoma or later</dd><dt>Processor</dt><dd>Apple Silicon (M1 or later) recommended; image analysis is slow on Intel-based Macs</dd><dt>Memory</dt><dd>At least 8 GB; 16 GB recommended for image analysis</dd><dt>Disk</dt><dd>~1 GB for the program and models, ~10 GB more for image analysis, plus your archive's thumbnails</dd></dl></div>
+    <div class="gereksinim"><h3>Android</h3><dl><dt>System</dt><dd>Android 7.0 or later</dd><dt>Device</dt><dd>Phone and tablet</dd><dt>Memory</dt><dd>4 GB or more recommended</dd><dt>Storage</dt><dd>~250 MB for the phrase search models (downloaded on first use)</dd></dl></div>
+    <div class="gereksinim"><h3>iOS</h3><dl><dt>System</dt><dd>iOS 15 / iPadOS 15 or later</dd><dt>Device</dt><dd>iPhone and iPad</dd><dt>Memory</dt><dd>4 GB or more recommended</dd><dt>Storage</dt><dd>~250 MB for the phrase search models (downloaded on first use)</dd></dl></div>
+  </div>
+  <div class="hiz-notu">
+    <div class="ozellik-simge buyuk"><svg class="i"><use href="#i-yildizli"/></svg></div>
+    <div>
+      <h3>AI indexing speed depends on your hardware</h3>
+      <p>Image analysis (the AI that writes titles, descriptions and keywords) runs locally on your computer; its speed depends on the processor, memory and graphics card. On an NVIDIA graphics card with 8 GB of memory it takes about 3 seconds per image, so 1,000 images are done in under an hour. On a computer without a graphics card the same work takes many times longer.</p>
+      <p>Image summaries, face recognition and phrase search are lighter and run on any computer. Indexing runs in the background; you can stop it and pick up where it left off. On a phone, indexing speed depends on the phone's processor.</p>
+    </div>
+  </div>
+</section>
+
+<section id="indir" class="indir">
+  <img src="../img/icon.png" alt="">
+  <h2>Try Gindeks today</h2>
+  <p>Download it free, index your first folder, find what you are looking for.</p>
+  <div class="indir-kartlar">
+    <div class="indir-kart">
+      <h3>Computer</h3>
+      <!-- Kurulum dosyaları sabit adla durur; her sürümde aynı ada kopyalanır -->
+      <a class="dugme" data-yakinda href="../indir/Gindeks-Windows.exe"><svg class="i dolu"><use href="#i-windows"/></svg><span>Download for Windows</span></a>
+      <a class="dugme" data-yakinda href="../indir/Gindeks-Mac.dmg"><svg class="i dolu"><use href="#i-apple"/></svg><span>Download for Mac</span></a>
+    </div>
+    <div class="indir-kart">
+      <h3>Phone and tablet</h3>
+      <div class="magazalar"><a data-yakinda href="https://apps.apple.com/app/gindeks"><img src="../img/app-store.png" alt="Download on the App Store"></a><a data-yakinda href="https://play.google.com/store/apps/details?id=tr.gen.gercelman.gindeks"><img src="../img/google-play.png" alt="Get it on Google Play"></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Yayına dek indirme ve mağaza bağlantıları bu paneli açar (data-yakinda); yayında öznitelik kaldırılır. -->
+<dialog id="yakinda" class="yakinda-panel">
+  <img src="../img/icon.png" alt="">
+  <p class="yakinda-yazi">Coming soon</p>
+  <p>AI-powered indexing and image archive management.</p>
+  <form method="dialog"><button class="dugme">Close</button></form>
+</dialog>
+
 <footer class="alt">
   <div><img src="../img/icon.png" alt=""><img class="yazi-logo" src="../img/gindeks-yazi.webp" alt="Gindeks"></div>
   <p><a href="../gizlilik.html">Privacy policy</a> · <span>© 2026 İhsan Gerçelman. All rights reserved.</span></p>
 </footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-ara" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></symbol>
+  <symbol id="i-yildizli" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/><path d="M16 3v4M14 5h4"/></symbol>
+  <symbol id="i-kisi" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c1-4 4-6 7.5-6s6.5 2 7.5 6"/></symbol>
+  <symbol id="t-ana" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></symbol>
+  <symbol id="t-galeri" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M3 17l5-4 4 3 3-2 6 4"/></symbol>
+  <symbol id="t-kisiler" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17.5 14.5c2.2.3 3.5 2 3.5 4.5"/></symbol>
+  <symbol id="t-secki" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h4l2 2h7a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></symbol>
+  <symbol id="t-bilgisayar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+  <symbol id="i-konum" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-benzer" viewBox="0 0 24 24"><rect x="3" y="3" width="11" height="11" rx="2.5"/><rect x="10" y="10" width="11" height="11" rx="2.5"/></symbol>
+  <symbol id="i-disk" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="2.5"/><path d="M7 12h5"/><circle cx="16.5" cy="12" r="1"/></symbol>
+  <symbol id="i-ayar" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+  <symbol id="i-yukari" viewBox="0 0 24 24"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></symbol>
+  <symbol id="i-oynat" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 10.5 5-3v9l-5-3"/></symbol>
+  <symbol id="i-windows" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path d="M16.4 1.4c0 1.1-.4 2.2-1.2 3.1-1 1-2.2 1.6-3.5 1.5V5.6c0-1.1.5-2.3 1.3-3.2.4-.5 1-.8 1.6-1.1.6-.3 1.3-.5 1.8-.5v.6zM20.9 17.4c-.4.8-.8 1.6-1.3 2.3-.7 1-1.2 1.6-1.6 2-.7.6-1.4.9-2.1.9-.5 0-1.2-.2-2-.5-.8-.3-1.5-.5-2.1-.5-.7 0-1.4.2-2.2.5-.8.3-1.4.5-1.9.5-.7 0-1.4-.3-2.2-1-.5-.4-1-1.1-1.7-2-.7-1-1.3-2.2-1.8-3.6-.5-1.5-.7-2.9-.7-4.3 0-1.6.3-3 1-4.1.5-.9 1.3-1.6 2.2-2.2.9-.5 1.9-.8 2.9-.8.6 0 1.3.2 2.3.5.9.4 1.5.5 1.8.5.2 0 .9-.2 2-.6 1.1-.4 2-.5 2.7-.5 2 .2 3.5.9 4.5 2.4-1.8 1.1-2.7 2.6-2.7 4.5 0 1.5.6 2.8 1.7 3.8.5.5 1 .8 1.7 1.1l-.4 1.1z"/></symbol>
+  <symbol id="i-kilit" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+  <symbol id="i-dil" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></symbol>
+</svg>
+
+<a class="basa-don" href="#" aria-label="Back to top" title="Back to top"><svg class="i"><use href="#i-yukari"/></svg></a>
 <script src="../js/dil.js"></script>
+<script src="../js/site.js"></script>
 </body>
 </html>

@@ -12,8 +12,7 @@ const WWW = path.join(KOK, 'www');
 const SITE = 'https://gindeks.app/';
 // Şablon → yayımlanan ad ('' dizinin kendisi) ve özel ek bilgi
 const SAYFALAR = [
-  { sablon: 'index.html', ad: '', baslik: 'y.sayfa', tanim: 'y.tanim' },
-  { sablon: 'anasayfa.html', ad: 'anasayfa.html', baslik: 'a.sayfa', tanim: 'a.tanim', uygulama: true }
+  { sablon: 'index.html', ad: '', baslik: 'a.sayfa', tanim: 'a.tanim', uygulama: true }
 ];
 const YEDEK = 'en'; // x-default ve tanınmayan tarayıcı dili
 const OG_YERI = { tr: 'tr_TR', en: 'en_US', de: 'de_DE', fr: 'fr_FR', es: 'es_ES', it: 'it_IT', pt: 'pt_BR', zh: 'zh_CN' };

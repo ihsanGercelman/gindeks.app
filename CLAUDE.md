@@ -3,8 +3,8 @@
 Gindeks masaüstü (`C:\_CC\Uygulamalar\gindeks`) ve Gindeks Mobil (`C:\_CC\Uygulamalar\gindeks-mobil`) uygulamalarını tanıtan
 web sitesi; hedef adres gindeks.app. Klasör `C:\_CC\Uygulamalar\gindeks.app`, GitHub deposu `ihsanGercelman/gindeks.app`.
 Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucuya kopyalar). Sayfalar her dil için
-`www/<dil>/` altındadır: `index.html` (şimdilik yalnız "Çok yakında" sayfası; İhsan, 2026-12-10) ve `anasayfa.html`
-(asıl ana sayfa, İhsan bununla dener); kökteki `index.html` ve `anasayfa.html` ziyaretçiyi diline gönderir. Ayrıca
+`www/<dil>/index.html` ana sayfasıdır (İhsan, 2026-12-10: geçici "Çok yakında" sayfası kaldırıldı, ana sayfa
+`index.html` oldu); kökteki `index.html` ziyaretçiyi diline gönderir. Ayrıca
 `gizlilik.html`, `css/site.css`, `js/dil.js`, `js/site.js`, `img/`, `sitemap.xml`, `robots.txt`. Proje dosyaları (bu
 dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 
@@ -41,10 +41,10 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 - Gindeks ailesi yalnız 8 dilde çalışır: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce,
   Çince (basit). Site de yalnız bu dillerdedir; yeni dil ancak uygulamalara eklenince siteye eklenir.
 - Açılış dili: ziyaretçinin seçtiği (`localStorage` `gindeks-dil`), yoksa tarayıcı dili (ilk uyan tercih), o da 8'den
-  biri değilse İngilizce. Geleneksel Çince (zh-TW/HK/Hant) basit Çince sayılmaz. Üst çubukta (çok yakında sayfasında
-  sağ üstte) dil seçici hep görünür. Bu seçimi kök sayfası yapar (`araclar/sayfalari_yay.js` içindeki yönlendirme).
+  biri değilse İngilizce. Geleneksel Çince (zh-TW/HK/Hant) basit Çince sayılmaz. Üst çubukta dil seçici hep
+  görünür. Bu seçimi kök sayfası yapar (`araclar/sayfalari_yay.js` içindeki yönlendirme).
 - Metinler tek yerde: `kaynak/metinler.js` (`DILLER`, `METINLER`; her dilde bütün anahtarlar). Şablonlar
-  (`kaynak/index.html`, `kaynak/anasayfa.html`) metin taşımaz, `data-m="anahtar"` (boş öğenin içeriği) ve
+  (`kaynak/index.html`) metin taşımaz, `data-m="anahtar"` (boş öğenin içeriği) ve
   `data-m-<öznitelik>="anahtar"` (alt, content, aria-label, title) ile bağlanır. Yeni metin sekiz dile birden eklenir.
 - Sayfalar üretilir, elle düzenlenmez (SEO, İhsan 2026-12-10): şablon ya da metin değişince `node araclar/sayfalari_yay.js`
   çalıştırılır ve çıktısı (`www/<dil>/`, kök sayfaları, `sitemap.xml`) birlikte commit edilir. Betik her dil için içi dolu
@@ -82,8 +82,8 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
   (timelapse) videoları, Görsel gösterisi videoları). Kopyaları bulma ile esnek harici disk ayrı faydalardır.
   Başka ürün adı (Photoshop, Lightroom, Bridge, Camera Raw…) geçmez; "popüler görsel düzenleyici yazılımlarla tam
   uyum" denir. Ortak veri klasörü ve çok kullanıcılı çalışma tanıtılmaz.
-- `anasayfa.html` yayımlanmış ürün gibi yazılır (İhsan, 2026-12-10): masaüstü Windows ve Mac, mobil Google Play ve
-  App Store'da; metinlerde "yakında" yoktur. Yayına çıkana dek `index.html` "Çok yakında" sayfasıdır.
+- Ana sayfa yayımlanmış ürün gibi yazılır (İhsan, 2026-12-10): masaüstü Windows ve Mac, mobil Google Play ve
+  App Store'da; metinlerde "yakında" yoktur.
 - Yayına dek (İhsan, 2026-12-10) indirme düğmeleri ve mağaza rozetleri "Çok yakında" panelini açar (`data-yakinda`
   özniteliği, `#yakinda` paneli). Yayında öznitelik kaldırılır; bağlantılar zaten gerçek adreslerdedir.
 - İndirme: kurulum dosyaları sabit adla `www/indir/Gindeks-Windows.exe` ve `www/indir/Gindeks-Mac.dmg` (her sürümde

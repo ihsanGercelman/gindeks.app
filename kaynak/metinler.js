@@ -115,8 +115,6 @@ const METINLER = {
 
     'gizlilik': `Gizlilik politikası`, 'telif': `© 2026 İhsan Gerçelman. Tüm hakları saklıdır.`, 'kapat': `Kapat`, 'basa': `Başa dön`,
 
-    'y.sayfa': `Gindeks — Çok yakında`,
-    'y.tanim': `Gindeks: yapay zekâ destekli indeksleme ve görsel arşiv yönetimi. Çok yakında.`,
     'y.yakinda': `Çok yakında`, 'y.slogan': `Yapay zekâ destekli indeksleme ve görsel arşiv yönetimi.`
   },
 
@@ -226,8 +224,6 @@ const METINLER = {
 
     'gizlilik': `Privacy policy`, 'telif': `© 2026 İhsan Gerçelman. All rights reserved.`, 'kapat': `Close`, 'basa': `Back to top`,
 
-    'y.sayfa': `Gindeks — Coming soon`,
-    'y.tanim': `Gindeks: AI-powered indexing and image archive management. Coming soon.`,
     'y.yakinda': `Coming soon`, 'y.slogan': `AI-powered indexing and image archive management.`
   },
 
@@ -337,8 +333,6 @@ const METINLER = {
 
     'gizlilik': `Datenschutzerklärung`, 'telif': `© 2026 İhsan Gerçelman. Alle Rechte vorbehalten.`, 'kapat': `Schließen`, 'basa': `Nach oben`,
 
-    'y.sayfa': `Gindeks — Demnächst`,
-    'y.tanim': `Gindeks: KI-gestützte Indexierung und Verwaltung von Bildarchiven. Demnächst verfügbar.`,
     'y.yakinda': `Demnächst`, 'y.slogan': `KI-gestützte Indexierung und Verwaltung von Bildarchiven.`
   },
 
@@ -448,8 +442,6 @@ const METINLER = {
 
     'gizlilik': `Politique de confidentialité`, 'telif': `© 2026 İhsan Gerçelman. Tous droits réservés.`, 'kapat': `Fermer`, 'basa': `Haut de page`,
 
-    'y.sayfa': `Gindeks — Bientôt disponible`,
-    'y.tanim': `Gindeks : indexation par IA et gestion d'archives d'images. Bientôt disponible.`,
     'y.yakinda': `Bientôt disponible`, 'y.slogan': `Indexation par IA et gestion d'archives d'images.`
   },
 
@@ -559,8 +551,6 @@ const METINLER = {
 
     'gizlilik': `Política de privacidad`, 'telif': `© 2026 İhsan Gerçelman. Todos los derechos reservados.`, 'kapat': `Cerrar`, 'basa': `Volver arriba`,
 
-    'y.sayfa': `Gindeks — Muy pronto`,
-    'y.tanim': `Gindeks: indexación con IA y gestión de archivos de imágenes. Muy pronto.`,
     'y.yakinda': `Muy pronto`, 'y.slogan': `Indexación con IA y gestión de archivos de imágenes.`
   },
 
@@ -670,8 +660,6 @@ const METINLER = {
 
     'gizlilik': `Informativa sulla privacy`, 'telif': `© 2026 İhsan Gerçelman. Tutti i diritti riservati.`, 'kapat': `Chiudi`, 'basa': `Torna su`,
 
-    'y.sayfa': `Gindeks — Prossimamente`,
-    'y.tanim': `Gindeks: indicizzazione con IA e gestione di archivi di immagini. Prossimamente.`,
     'y.yakinda': `Prossimamente`, 'y.slogan': `Indicizzazione con IA e gestione di archivi di immagini.`
   },
 
@@ -781,8 +769,6 @@ const METINLER = {
 
     'gizlilik': `Política de privacidade`, 'telif': `© 2026 İhsan Gerçelman. Todos os direitos reservados.`, 'kapat': `Fechar`, 'basa': `Voltar ao topo`,
 
-    'y.sayfa': `Gindeks — Em breve`,
-    'y.tanim': `Gindeks: indexação com IA e gestão de acervos de imagens. Em breve.`,
     'y.yakinda': `Em breve`, 'y.slogan': `Indexação com IA e gestão de acervos de imagens.`
   },
 
@@ -892,8 +878,6 @@ const METINLER = {
 
     'gizlilik': `隐私政策`, 'telif': `© 2026 İhsan Gerçelman。保留所有权利。`, 'kapat': `关闭`, 'basa': `返回顶部`,
 
-    'y.sayfa': `Gindeks — 即将推出`,
-    'y.tanim': `Gindeks：AI 驱动的索引与图片档案管理。即将推出。`,
     'y.yakinda': `即将推出`, 'y.slogan': `AI 驱动的索引与图片档案管理。`
   }
 };

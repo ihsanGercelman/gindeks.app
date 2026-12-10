@@ -220,7 +220,7 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .yakinda-panel::backdrop { background: rgba(4,13,28,.7); backdrop-filter: blur(3px); }
 .yakinda-panel img { display: block; margin: 0 auto; width: 80px; height: 80px; border-radius: 20px; box-shadow: 0 0 40px rgba(45,134,240,.55); }
 .yakinda-panel p { color: var(--soluk); margin: 0 0 24px; }
-.yakinda-panel .yakinda-yazi { margin: 18px 0 8px; }
+.yakinda-panel .yakinda-yazi { margin: 18px 0 8px; font-size: clamp(28px, 4vw, 40px); font-weight: 800; letter-spacing: -.5px; color: var(--altin); }
 
 /* İndir ve alt */
 .indir { text-align: center; padding: 96px 24px; color: #fff; background: radial-gradient(ellipse at 50% 0%, #12306b, var(--zemin) 70%); }
@@ -269,16 +269,6 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .metin .madde { padding-left: 18px; text-indent: -12px; }
 .alt a { color: inherit; text-decoration: underline; }
 
-/* Çok yakında sayfası (index.html): üst bandın zemini, ortada simge ve başlık */
-.yakinda-sayfa { min-height: 100vh; display: flex; flex-direction: column; }
-.yakinda { position: relative; flex: 1; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 64px 24px;
-  background: radial-gradient(ellipse at 50% 40%, #12306b 0%, var(--gece2) 45%, var(--zemin) 100%); }
-.yakinda .izgara-cizgi { mask-image: radial-gradient(ellipse at 50% 50%, #000 10%, transparent 70%); -webkit-mask-image: radial-gradient(ellipse at 50% 50%, #000 10%, transparent 70%); }
-.yakinda-ic { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.yakinda .baslik-gorsel { margin-bottom: 18px; }
-.yakinda-yazi { margin: 0 0 10px; font-size: clamp(28px, 4vw, 40px); font-weight: 800; letter-spacing: -.5px; color: var(--altin); }
-.yakinda .slogan { margin: 0; }
-
 /* Mağaza rozetleri (İhsan'ın verdiği görseller), mağaza sayfasına bağlı */
 .magazalar { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .magazalar img { height: 48px; width: auto; }
@@ -300,7 +290,6 @@ svg.i.dolu { fill: currentColor; stroke: none; width: 20px; height: 20px; }
   border-radius: 12px; padding: 7px 10px; cursor: pointer; }
 .dil-secici:hover { border-color: var(--mavi-acik); }
 .ust .dil-secici { margin-left: -8px; }
-.yakinda-dil { position: absolute; top: 20px; right: 24px; z-index: 1; }
 .diller .dil-adlari { margin-top: 14px; }
 /* Uzun dillerde (Almanca, Fransızca) üst menü dar ekranda logoya dayanmasın */
 .logo-baglanti { flex: none; }
