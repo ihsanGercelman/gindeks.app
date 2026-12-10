@@ -29,13 +29,21 @@ Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucu
 - Masaüstü pencere ve telefon çizimleri gerçek ekran görüntüsü değil, CSS ile çizilir; küçük resimler Gindeks Mobil'in
   örnek arşivindeki `sahne()` ile koddan üretilir. Masaüstü çizimi uygulamanın görünüşüne uyar (koyu zemin, açık gri
   slayt çerçeveli pullar, kurdele, kırmızı konum iğnesi).
-- Terimler uygulamalarla aynı: arama sözü (söz), seçki, kurdele, indeksle, görsel, kişi.
+- Terimler uygulamalarla aynı: arama sözü (söz), seçki, indeksle, görsel, kişi. Sitede "kurdele" denmez, "görsel
+  notları" denir (İhsan, 2026-12-10; çizimdeki `.kurdele` yalnız iç sınıf adı).
 
 ## İçerik
 - `gizlilik.html` elle düzenlenmez: masaüstü deposundaki `gindeks/gizlilik.json`'dan `py -3 araclar/gizlilik_yay.py`
   üretir (başlık ve alt kısım da o betikte). Sayfa düzeni değişince betik de güncellenir.
 - Metinler uygulamaların CLAUDE.md'lerindeki gerçek özelliklere ve ürün kararlarına dayanır (masaüstü ücretsiz, Pro tek
   seferlik ve ömür boyu, 60 gün deneme, mobil mağazalarda satış). Olmayan özellik yazılmaz; fiyat tutarı henüz yok.
+- Ana sayfanın içeriği masaüstü oturumunun çıkardığı olanak ve fayda listesine dayanır (İhsan, 2026-12-10). En güçlü
+  vurgu gizliliktir (kahramanın hemen altında): dışarıya veri gitmez, yapay zekâ bilgisayarda yerel çalışır, çalışmak
+  için internet gerekmez (modeller kurulumda bir kez iner, haritada gösterme internet ister; metin yanıltmaz).
+  Üretim araçları açık adlarıyla yazılır (HDR, Panorama, Yıldız izi fotoğrafı, Yıldız izi ve normal an geçişi
+  (timelapse) videoları, Görsel gösterisi videoları). Kopyaları bulma ile esnek harici disk ayrı faydalardır.
+  Başka ürün adı (Photoshop, Lightroom, Bridge, Camera Raw…) geçmez; "popüler görsel düzenleyici yazılımlarla tam
+  uyum" denir. Ortak veri klasörü ve çok kullanıcılı çalışma tanıtılmaz.
 - `anasayfa.html` yayımlanmış ürün gibi yazılır (İhsan, 2026-12-10): masaüstü Windows ve Mac, mobil Google Play ve
   App Store'da; sayfada "yakında" yoktur. Yayına çıkana dek `index.html` "Çok yakında" sayfasıdır.
 - İndirme: kurulum dosyaları sabit adla `www/indir/Gindeks-Windows.exe` ve `www/indir/Gindeks-Mac.dmg` (her sürümde

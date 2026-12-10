@@ -135,13 +135,33 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .adimlar h3 { font-size: 18px; margin: 16px 0 6px; }
 .adimlar p { margin: 0; color: var(--soluk); }
 
-/* Gizlilik */
-.gizlilik { padding-top: 0; }
-.gizlilik-kutu { display: flex; gap: 28px; align-items: center; border-radius: 28px; padding: 40px; color: #fff;
-  background: radial-gradient(ellipse at 15% 30%, #163a7c, var(--yuzey)); border: 1px solid var(--cizgi); }
+/* Gizlilik: sayfanın en güçlü vurgusu (İhsan, 2026-12-10); kahramanın hemen altında */
+.gizlilik { padding-top: 72px; padding-bottom: 24px; }
+.gizlilik-kutu { border-radius: 28px; padding: 40px; color: #fff;
+  background: radial-gradient(ellipse at 15% 30%, #163a7c, var(--yuzey)); border: 1px solid rgba(127,214,255,.35);
+  box-shadow: 0 0 60px rgba(45,134,240,.18); }
+.gizlilik-bas { display: flex; gap: 24px; align-items: center; }
 .gizlilik-kutu .ozellik-simge { background: rgba(127,214,255,.12); color: var(--mavi-acik); }
-.gizlilik-kutu h2 { font-size: 28px; }
-.gizlilik-kutu p { color: #c9d6ea; margin: 10px 0 0; max-width: 760px; }
+.gizlilik-kutu h2 { font-size: clamp(26px, 3.4vw, 36px); }
+.gizlilik-kutu p { color: #c9d6ea; margin: 10px 0 0; }
+.gizlilik-maddeler { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; }
+.gizlilik-maddeler div { background: rgba(9,31,60,.45); border: 1px solid var(--cizgi); border-radius: 18px; padding: 20px; }
+.gizlilik-maddeler h3 { font-size: 17px; color: var(--mavi-acik); }
+.gizlilik-maddeler p { font-size: 15px; margin-top: 8px; }
+
+/* Öne çıkanların altında gruplu kısa liste */
+.gruplar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 40px; }
+.gruplar h3 { font-size: 16px; color: var(--mavi-acik); margin-bottom: 8px; }
+.gruplar ul { margin: 0; padding-left: 18px; color: var(--soluk); font-size: 15px; display: flex; flex-direction: column; gap: 6px; }
+
+/* Düzenle ve üret: iki kutu yan yana */
+.iki-kutu { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.kutu { background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: var(--yuvarlak); padding: 28px; }
+.kutu h3 { font-size: 20px; margin: 16px 0 14px; }
+.kutu .liste { margin-top: 18px; }
+.cipler.acik span { background: rgba(127,214,255,.12); color: #dbe7f6; font-size: 14px; }
+.kutu-not { color: var(--soluk); font-size: 15px; margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--cizgi); }
+.not.orta { text-align: center; margin-top: 24px; }
 
 /* Fiyat */
 .fiyatlar { display: grid; grid-template-columns: repeat(2, minmax(0, 380px)); justify-content: center; gap: 20px; }
@@ -180,14 +200,20 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
   .pencere-govde { grid-template-columns: 1fr; }
   .pencere-agac, .pencere-bilgi { display: none; }
   .iki-sutun { grid-template-columns: 1fr; gap: 48px; }
+  .gizlilik-maddeler { grid-template-columns: 1fr 1fr; }
+  .iki-kutu { grid-template-columns: 1fr; }
 }
+@media (max-width: 760px) { .gruplar { grid-template-columns: 1fr; } }
 @media (max-width: 640px) {
   .ust nav { display: none; }
   .ust .dugme { margin-left: auto; }
   .ozellik-izgara, .adimlar, .fiyatlar { grid-template-columns: 1fr; }
   .pullar { grid-template-columns: repeat(3, 1fr); }
   .bolum { padding-top: 72px; padding-bottom: 72px; }
-  .gizlilik-kutu { flex-direction: column; align-items: flex-start; padding: 28px; }
+  .gizlilik-kutu { padding: 24px; }
+  .gizlilik-bas { flex-direction: column; align-items: flex-start; }
+  .gizlilik-maddeler { grid-template-columns: 1fr; }
+  .kutu { padding: 22px; }
   .alt { flex-direction: column; }
   .telefon { width: 290px; }
 }
