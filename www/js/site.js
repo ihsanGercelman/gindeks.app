@@ -42,3 +42,8 @@ for (let k = 0; k < 14; k++) {
   yollar += '<path d="' + d + '" style="opacity:' + (0.25 + k / 28).toFixed(2) + '"/>';
 }
 dalga.innerHTML = yollar;
+
+// Yayına dek indirme ve mağaza bağlantıları "Çok yakında" panelini açar; panelin dışına tıklamak da kapatır.
+const yakinda = document.getElementById('yakinda');
+document.querySelectorAll('[data-yakinda]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); yakinda.showModal(); }));
+yakinda.addEventListener('click', e => { if (e.target === yakinda) yakinda.close(); });

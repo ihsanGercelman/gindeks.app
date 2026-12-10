@@ -207,6 +207,14 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .hiz-notu p { color: var(--soluk); margin: 0 0 10px; }
 .hiz-notu p:last-child { margin-bottom: 0; }
 
+/* Çok yakında paneli */
+.yakinda-panel { width: min(400px, calc(100% - 48px)); padding: 36px 28px 28px; border: 1px solid var(--cizgi); border-radius: 28px; text-align: center;
+  color: var(--yazi); background: radial-gradient(ellipse at 50% 0%, #12306b, var(--yuzey) 75%); box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+.yakinda-panel::backdrop { background: rgba(4,13,28,.7); backdrop-filter: blur(3px); }
+.yakinda-panel img { display: block; margin: 0 auto; width: 80px; height: 80px; border-radius: 20px; box-shadow: 0 0 40px rgba(45,134,240,.55); }
+.yakinda-panel p { color: var(--soluk); margin: 0 0 24px; }
+.yakinda-panel .yakinda-yazi { margin: 18px 0 8px; }
+
 /* İndir ve alt */
 .indir { text-align: center; padding: 96px 24px; color: #fff; background: radial-gradient(ellipse at 50% 0%, #12306b, var(--zemin) 70%); }
 .indir > img { width: 96px; height: 96px; border-radius: 24px; margin: 0 auto 22px; box-shadow: 0 0 44px rgba(45,134,240,.6); }

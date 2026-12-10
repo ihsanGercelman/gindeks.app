@@ -159,7 +159,7 @@
       <h2 data-m="mo.baslik"></h2>
       <p data-m="mo.metin"></p>
       <ul class="liste" data-m="mo.m"></ul>
-      <div class="magazalar"><a href="https://apps.apple.com/app/gindeks"><img src="img/app-store.png" data-m-alt="appstore"></a><a href="https://play.google.com/store/apps/details?id=tr.gen.gercelman.gindeks"><img src="img/google-play.png" data-m-alt="googleplay"></a></div>
+      <div class="magazalar"><a data-yakinda href="https://apps.apple.com/app/gindeks"><img src="img/app-store.png" data-m-alt="appstore"></a><a data-yakinda href="https://play.google.com/store/apps/details?id=tr.gen.gercelman.gindeks"><img src="img/google-play.png" data-m-alt="googleplay"></a></div>
     </div>
   </div>
 </section>
@@ -249,15 +249,23 @@
     <div class="indir-kart">
       <h3 data-m="in.bilgisayar"></h3>
       <!-- Kurulum dosyaları sabit adla durur; her sürümde aynı ada kopyalanır -->
-      <a class="dugme" href="indir/Gindeks-Windows.exe"><svg class="i dolu"><use href="#i-windows"/></svg><span data-m="in.windows"></span></a>
-      <a class="dugme" href="indir/Gindeks-Mac.dmg"><svg class="i dolu"><use href="#i-apple"/></svg><span data-m="in.mac"></span></a>
+      <a class="dugme" data-yakinda href="indir/Gindeks-Windows.exe"><svg class="i dolu"><use href="#i-windows"/></svg><span data-m="in.windows"></span></a>
+      <a class="dugme" data-yakinda href="indir/Gindeks-Mac.dmg"><svg class="i dolu"><use href="#i-apple"/></svg><span data-m="in.mac"></span></a>
     </div>
     <div class="indir-kart">
       <h3 data-m="in.telefon"></h3>
-      <div class="magazalar"><a href="https://apps.apple.com/app/gindeks"><img src="img/app-store.png" data-m-alt="appstore"></a><a href="https://play.google.com/store/apps/details?id=tr.gen.gercelman.gindeks"><img src="img/google-play.png" data-m-alt="googleplay"></a></div>
+      <div class="magazalar"><a data-yakinda href="https://apps.apple.com/app/gindeks"><img src="img/app-store.png" data-m-alt="appstore"></a><a data-yakinda href="https://play.google.com/store/apps/details?id=tr.gen.gercelman.gindeks"><img src="img/google-play.png" data-m-alt="googleplay"></a></div>
     </div>
   </div>
 </section>
+
+<!-- Yayına dek indirme ve mağaza bağlantıları bu paneli açar (data-yakinda); yayında öznitelik kaldırılır. -->
+<dialog id="yakinda" class="yakinda-panel">
+  <img src="img/icon.png" alt="">
+  <p class="yakinda-yazi" data-m="y.yakinda"></p>
+  <p data-m="y.slogan"></p>
+  <form method="dialog"><button class="dugme" data-m="kapat"></button></form>
+</dialog>
 
 <footer class="alt">
   <div><img src="img/icon.png" alt=""><img class="yazi-logo" src="img/gindeks-yazi.webp" alt="Gindeks"></div>

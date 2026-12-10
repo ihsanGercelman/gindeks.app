@@ -112,7 +112,7 @@ const METINLER = {
     'in.baslik': `Gindeks'i bugün dene`, 'in.metin': `Ücretsiz indir, ilk klasörünü indeksle, aradığını bul.`,
     'in.bilgisayar': `Bilgisayar`, 'in.windows': `Windows için indir`, 'in.mac': `Mac için indir`, 'in.telefon': `Telefon ve tablet`,
 
-    'gizlilik': `Gizlilik politikası`, 'telif': `© 2026 İhsan Gerçelman. Tüm hakları saklıdır.`,
+    'gizlilik': `Gizlilik politikası`, 'telif': `© 2026 İhsan Gerçelman. Tüm hakları saklıdır.`, 'kapat': `Kapat`,
 
     'y.sayfa': `Gindeks — Çok yakında`,
     'y.tanim': `Gindeks: yapay zekâ destekli indeksleme ve görsel arşiv yönetimi. Çok yakında.`,
@@ -222,7 +222,7 @@ const METINLER = {
     'in.baslik': `Try Gindeks today`, 'in.metin': `Download it free, index your first folder, find what you are looking for.`,
     'in.bilgisayar': `Computer`, 'in.windows': `Download for Windows`, 'in.mac': `Download for Mac`, 'in.telefon': `Phone and tablet`,
 
-    'gizlilik': `Privacy policy`, 'telif': `© 2026 İhsan Gerçelman. All rights reserved.`,
+    'gizlilik': `Privacy policy`, 'telif': `© 2026 İhsan Gerçelman. All rights reserved.`, 'kapat': `Close`,
 
     'y.sayfa': `Gindeks — Coming soon`,
     'y.tanim': `Gindeks: AI-powered indexing and image archive management. Coming soon.`,
@@ -332,7 +332,7 @@ const METINLER = {
     'in.baslik': `Probier Gindeks noch heute`, 'in.metin': `Kostenlos herunterladen, ersten Ordner indexieren, finden, was du suchst.`,
     'in.bilgisayar': `Computer`, 'in.windows': `Für Windows herunterladen`, 'in.mac': `Für Mac herunterladen`, 'in.telefon': `Smartphone und Tablet`,
 
-    'gizlilik': `Datenschutzerklärung`, 'telif': `© 2026 İhsan Gerçelman. Alle Rechte vorbehalten.`,
+    'gizlilik': `Datenschutzerklärung`, 'telif': `© 2026 İhsan Gerçelman. Alle Rechte vorbehalten.`, 'kapat': `Schließen`,
 
     'y.sayfa': `Gindeks — Demnächst`,
     'y.tanim': `Gindeks: KI-gestützte Indexierung und Verwaltung von Bildarchiven. Demnächst verfügbar.`,
@@ -442,7 +442,7 @@ const METINLER = {
     'in.baslik': `Essayez Gindeks dès aujourd'hui`, 'in.metin': `Téléchargez-le gratuitement, indexez votre premier dossier, trouvez ce que vous cherchez.`,
     'in.bilgisayar': `Ordinateur`, 'in.windows': `Télécharger pour Windows`, 'in.mac': `Télécharger pour Mac`, 'in.telefon': `Téléphone et tablette`,
 
-    'gizlilik': `Politique de confidentialité`, 'telif': `© 2026 İhsan Gerçelman. Tous droits réservés.`,
+    'gizlilik': `Politique de confidentialité`, 'telif': `© 2026 İhsan Gerçelman. Tous droits réservés.`, 'kapat': `Fermer`,
 
     'y.sayfa': `Gindeks — Bientôt disponible`,
     'y.tanim': `Gindeks : indexation par IA et gestion d'archives d'images. Bientôt disponible.`,
@@ -552,7 +552,7 @@ const METINLER = {
     'in.baslik': `Prueba Gindeks hoy`, 'in.metin': `Descárgalo gratis, indexa tu primera carpeta y encuentra lo que buscas.`,
     'in.bilgisayar': `Ordenador`, 'in.windows': `Descargar para Windows`, 'in.mac': `Descargar para Mac`, 'in.telefon': `Teléfono y tableta`,
 
-    'gizlilik': `Política de privacidad`, 'telif': `© 2026 İhsan Gerçelman. Todos los derechos reservados.`,
+    'gizlilik': `Política de privacidad`, 'telif': `© 2026 İhsan Gerçelman. Todos los derechos reservados.`, 'kapat': `Cerrar`,
 
     'y.sayfa': `Gindeks — Muy pronto`,
     'y.tanim': `Gindeks: indexación con IA y gestión de archivos de imágenes. Muy pronto.`,
@@ -662,7 +662,7 @@ const METINLER = {
     'in.baslik': `Prova Gindeks oggi`, 'in.metin': `Scaricalo gratis, indicizza la tua prima cartella, trova ciò che cerchi.`,
     'in.bilgisayar': `Computer`, 'in.windows': `Scarica per Windows`, 'in.mac': `Scarica per Mac`, 'in.telefon': `Telefono e tablet`,
 
-    'gizlilik': `Informativa sulla privacy`, 'telif': `© 2026 İhsan Gerçelman. Tutti i diritti riservati.`,
+    'gizlilik': `Informativa sulla privacy`, 'telif': `© 2026 İhsan Gerçelman. Tutti i diritti riservati.`, 'kapat': `Chiudi`,
 
     'y.sayfa': `Gindeks — Prossimamente`,
     'y.tanim': `Gindeks: indicizzazione con IA e gestione di archivi di immagini. Prossimamente.`,
@@ -772,7 +772,7 @@ const METINLER = {
     'in.baslik': `Experimente o Gindeks hoje`, 'in.metin': `Baixe grátis, indexe sua primeira pasta e encontre o que procura.`,
     'in.bilgisayar': `Computador`, 'in.windows': `Baixar para Windows`, 'in.mac': `Baixar para Mac`, 'in.telefon': `Celular e tablet`,
 
-    'gizlilik': `Política de privacidade`, 'telif': `© 2026 İhsan Gerçelman. Todos os direitos reservados.`,
+    'gizlilik': `Política de privacidade`, 'telif': `© 2026 İhsan Gerçelman. Todos os direitos reservados.`, 'kapat': `Fechar`,
 
     'y.sayfa': `Gindeks — Em breve`,
     'y.tanim': `Gindeks: indexação com IA e gestão de acervos de imagens. Em breve.`,
@@ -882,7 +882,7 @@ const METINLER = {
     'in.baslik': `今天就试试 Gindeks`, 'in.metin': `免费下载，为第一个文件夹建立索引，找到你要找的。`,
     'in.bilgisayar': `电脑`, 'in.windows': `下载 Windows 版`, 'in.mac': `下载 Mac 版`, 'in.telefon': `手机和平板`,
 
-    'gizlilik': `隐私政策`, 'telif': `© 2026 İhsan Gerçelman。保留所有权利。`,
+    'gizlilik': `隐私政策`, 'telif': `© 2026 İhsan Gerçelman。保留所有权利。`, 'kapat': `关闭`,
 
     'y.sayfa': `Gindeks — 即将推出`,
     'y.tanim': `Gindeks：AI 驱动的索引与图片档案管理。即将推出。`,
