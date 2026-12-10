@@ -68,6 +68,8 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
   Telefonda kendi galerisi, seçkileri, benzer görsel ve cihazda cümleyle arama her zaman ücretsiz.
 - Yalnız Pro: sınırsız görsel analiz ve yüz tanıma; Düzenleyicide kaydetme; otomatik yedekleme (İhsan, 2026-12-10; deneme bitince durur, elle yedekleme ve yedekten dönüş ücretsiz kalır); gösteri videosu; an geçişi (timelapse)
   videosu; yıldız izi görseli ve videosu; HDR; panorama; masaüstü–telefon bağlantısı.
+- Telefon bağlantısı (İhsan, 2026-12-10): deneme (60 gün, ilk indekslemeyle başlar) bitince Pro'su olmayan telefon bilgisayara
+  bağlanamaz; Pro'lu telefon bağlanır. Fiyat bölümündeki Pro listesinde bu belirtilir.
 - Sitede yeri fiyat bölümü (`fi.*`): Ücretsiz ve Pro listeleri bu karara uyar; karar değişince sekiz dilde birlikte güncellenir.
 
 ## İçerik
