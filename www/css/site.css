@@ -45,7 +45,7 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 /* İhsan'ın verdiği saydam başlık görseli (altın yay dahil); koyu zeminde hafif mavi ışıltı */
 .baslik-gorsel { width: min(500px, 100%); margin: 0 0 6px; }
 /* Açılış panosundaki alt başlık; altın yayın altında, başlığa ortalı */
-.alt-baslik { width: min(500px, 100%); text-align: center; font-size: clamp(25px, 3vw, 33px); font-weight: 800; line-height: 1.3; text-wrap: balance;
+.alt-baslik { width: min(500px, 100%); text-align: center; font-size: clamp(25px, 3vw, 33px); font-weight: 600; letter-spacing: .01em; line-height: 1.3; text-wrap: balance;
   color: #fff; margin: 0 0 22px; text-shadow: 0 0 18px rgba(127,214,255,.35); }
 .baslik-gorsel img { width: 100%; height: auto; filter: drop-shadow(0 0 22px rgba(127,214,255,.35)); }
 .slogan { font-size: 18px; color: #c9d6ea; max-width: 520px; margin: 0 0 28px; }
