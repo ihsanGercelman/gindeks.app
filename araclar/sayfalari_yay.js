@@ -96,10 +96,11 @@ function uret(s, dil, kok) {
   // Öznitelikler: data-m-alt="k" → alt="…"
   h = h.replace(/\sdata-m-([a-z-]+)="([^"]+)"/g, (_, oz, k) => ` ${oz}="${kacir(yaziya(metin(dil, k)))}"`);
   if (/data-m/.test(h)) throw new Error(`${s.sablon}: doldurulmamış data-m kaldı`);
-  // Dil seçici: her seçenek o dildeki aynı sayfaya gider
-  h = h.replace(/(<select class="dil-secici[^"]*"[^>]*>)<\/select>/g, (_, ac) => ac + DILLER.map(d =>
-    `<option value="${d[0]}"${d[0] === dil ? ' selected' : ''}>${d[1]}</option>`).join('') + '</select>');
-  h = h.replace(/(<div class="[^"]*\bdil-adlari\b[^"]*">)<\/div>/g, (_, ac) => ac + DILLER.map(d => '<span>' + d[1] + '</span>').join('') + '</div>');
+  // Dil seçici: bayraklı liste (İhsan, 2026-12-10: dil adının başında bayrak; <select> görsel taşımaz); her bağlantı o dildeki aynı sayfaya gider
+  const bayrak = k => `<img class="bayrak" src="img/bayrak/${k}.svg" alt="">`;
+  h = h.replace(/(<summary[^>]*>)<\/summary><div class="dil-menu"><\/div>/g, (_, ac) => ac + bayrak(dil) + '<span>' + DILLER.find(x => x[0] === dil)[1] +
+    '</span></summary><div class="dil-menu">' + DILLER.map(d => `<a href="${d[0]}/${s.ad}" hreflang="${d[2]}" data-dil="${d[0]}"${d[0] === dil ? ' aria-current="true"' : ''}>${bayrak(d[0])}${d[1]}</a>`).join('') + '</div>');
+  h = h.replace(/(<div class="[^"]*\bdil-adlari\b[^"]*">)<\/div>/g, (_, ac) => ac + DILLER.map(d => '<span>' + bayrak(d[0]) + d[1] + '</span>').join('') + '</div>');
   h = h.replace('<!-- SEO -->', seo(dil, s, kok) + (kok ? '\n' + yonlendirme(s) : ''));
   h = yollariBagla(h, kok ? '' : '../');
   const hedef = path.join(WWW, kok ? '' : dil, s.ad || 'index.html');

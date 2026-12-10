@@ -40,6 +40,10 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 ## Dil desteği (İhsan, 2026-12-10; üç projede ortak, ölçüm ayrıntısı masaüstü CLAUDE.md'de)
 - Gindeks ailesi yalnız 8 dilde çalışır: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce,
   Çince (basit). Site de yalnız bu dillerdedir; yeni dil ancak uygulamalara eklenince siteye eklenir.
+- Portekizce Brezilya Portekizcesidir (pt-BR; İhsan, 2026-12-10). Dil adları üç projede aynıdır (Çince: 简体中文) ve
+  başında bayrak durur (İhsan, 2026-12-10): ortak SVG dosyaları img/bayrak/<kod>.svg (mobil ve sitede aynı dosyalar;
+  İngilizce Birleşik Krallık, Portekizce Brezilya, Çince Çin bayrağı). Emoji bayrak kullanılmaz (Windows göstermez).
+  Masaüstüne dil seçimi gelince aynı dosyalar kullanılır.
 - Açılış dili: ziyaretçinin seçtiği (`localStorage` `gindeks-dil`), yoksa tarayıcı dili (ilk uyan tercih), o da 8'den
   biri değilse İngilizce. Geleneksel Çince (zh-TW/HK/Hant) basit Çince sayılmaz. Üst çubukta dil seçici hep
   görünür. Bu seçimi kök sayfası yapar (`araclar/sayfalari_yay.js` içindeki yönlendirme).

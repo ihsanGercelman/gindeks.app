@@ -289,9 +289,20 @@ svg.i.dolu { fill: currentColor; stroke: none; width: 20px; height: 20px; }
 @media (max-width: 640px) { .indir-kartlar { grid-template-columns: 1fr; } }
 
 /* Dil seçici (İhsan, 2026-12-10: site Gindeks'in 8 dilinde); seçim js/dil.js'de hatırlanır */
-.dil-secici { font: inherit; font-size: 14px; color: var(--yazi); background: var(--yuzey); border: 1px solid var(--cizgi);
-  border-radius: 12px; padding: 7px 10px; cursor: pointer; }
-.dil-secici:hover { border-color: var(--mavi-acik); }
+.dil-secici { position: relative; font-size: 14px; flex: none; }
+.dil-secici summary { list-style: none; display: flex; align-items: center; gap: 8px; color: var(--yazi); background: var(--yuzey);
+  border: 1px solid var(--cizgi); border-radius: 12px; padding: 7px 10px; cursor: pointer; user-select: none; }
+.dil-secici summary::-webkit-details-marker { display: none; }
+.dil-secici summary::after { content: ''; width: 6px; height: 6px; margin: -3px 2px 0 2px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); opacity: .7; }
+.dil-secici summary:hover, .dil-secici[open] summary { border-color: var(--mavi-acik); }
+.dil-menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 50; min-width: 190px; padding: 6px; background: var(--yuzey);
+  border: 1px solid var(--cizgi); border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,.45); }
+.dil-menu a { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; color: var(--yazi); text-decoration: none; white-space: nowrap; }
+.dil-menu a:hover { background: rgba(255,255,255,.07); }
+.dil-menu a[aria-current] { color: var(--mavi-acik); font-weight: 600; }
+/* Dil adının başındaki bayrak (mobil uygulamadakiyle aynı dosyalar) */
+.bayrak { width: 21px; height: 14px; border-radius: 2px; object-fit: cover; flex: none; box-shadow: 0 0 0 1px rgba(255,255,255,.15); }
+.dil-adlari .bayrak { margin-right: 6px; vertical-align: -2px; }
 .ust .dil-secici { margin-left: -8px; }
 .diller .dil-adlari { margin-top: 14px; }
 /* Uzun dillerde (Almanca, Fransızca) üst menü dar ekranda logoya dayanmasın */

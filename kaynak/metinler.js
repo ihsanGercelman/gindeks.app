@@ -5,7 +5,7 @@
 // [kod, dilin kendi adı, html lang]
 const DILLER = [
   ['tr', 'Türkçe', 'tr'], ['en', 'English', 'en'], ['de', 'Deutsch', 'de'], ['fr', 'Français', 'fr'],
-  ['es', 'Español', 'es'], ['it', 'Italiano', 'it'], ['pt', 'Português', 'pt'], ['zh', '简体中文', 'zh-Hans']
+  ['es', 'Español', 'es'], ['it', 'Italiano', 'it'], ['pt', 'Português', 'pt-BR'], ['zh', '简体中文', 'zh-Hans']
 ];
 
 const METINLER = {
