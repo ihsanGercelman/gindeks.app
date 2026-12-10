@@ -47,11 +47,23 @@ Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucu
 - `gizlilik.html` şimdilik yalnız Türkçe (kaynağı `gizlilik.json` Türkçe); çevirisi ayrı iş. Başlık görseli
   (`img/baslik.webp`, "Görsel indeks") Türkçe bir görseldir, dillere göre sürümü yok (mağaza rozetleri dilden bağımsız).
 
+## Gindeks Pro (İhsan, 2026-12-10; üç projede ortak, ayrıntı masaüstü CLAUDE.md'de)
+- Masaüstü ücretsiz; Pro tek seferlik, ömür boyu, yalnız mobil mağazalarda (App Store, Google Play) satılır, lisans
+  masaüstüne geçer. Deneme 60 gün tam özellik, ilk indekslemeyle başlar.
+- Temel kural: kısıt yalnız yeni iş yapmaya konur. Yapılmış analizler, kişiler, seçkiler, notlar, sözler hiçbir zaman
+  kilitlenmez; dosyaya yazılır, dışa aktarılır. Pro alınınca kaldığı yerden sürer.
+- Ücretsiz (deneme sonrası da): hızlı indeksleme, klasör izleme; görsel analiz ve yüz tanıma günde 10 görsel; arama
+  (söz, cümle, benzer); seçki, yıldız, görsel notları, not; elle düzenleme; dosyaya yazma; dışa aktarma; ekranda gösteri.
+  Telefonda kendi galerisi, seçkileri, benzer görsel ve cihazda cümleyle arama her zaman ücretsiz.
+- Yalnız Pro: sınırsız görsel analiz ve yüz tanıma; Düzenleyicide kaydetme; gösteri videosu; an geçişi (timelapse)
+  videosu; yıldız izi görseli ve videosu; HDR; panorama; masaüstü–telefon bağlantısı.
+- Sitede yeri fiyat bölümü (`fi.*`): Ücretsiz ve Pro listeleri bu karara uyar; karar değişince sekiz dilde birlikte güncellenir.
+
 ## İçerik
 - `gizlilik.html` elle düzenlenmez: masaüstü deposundaki `gindeks/gizlilik.json`'dan `py -3 araclar/gizlilik_yay.py`
   üretir (başlık ve alt kısım da o betikte). Sayfa düzeni değişince betik de güncellenir.
-- Metinler uygulamaların CLAUDE.md'lerindeki gerçek özelliklere ve ürün kararlarına dayanır (masaüstü ücretsiz, Pro tek
-  seferlik ve ömür boyu, 60 gün deneme, mobil mağazalarda satış). Olmayan özellik yazılmaz; fiyat tutarı henüz yok.
+- Metinler uygulamaların CLAUDE.md'lerindeki gerçek özelliklere ve ürün kararlarına dayanır. Olmayan özellik yazılmaz.
+  Fiyat belirlendi (ülke tablosu mobil CLAUDE.md'de); sitede rakam gösterilmez, İhsan aksini söylemedikçe.
 - Ana sayfanın içeriği masaüstü oturumunun çıkardığı olanak ve fayda listesine dayanır (İhsan, 2026-12-10). En güçlü
   vurgu gizliliktir (kahramanın hemen altında): dışarıya veri gitmez, yapay zekâ bilgisayarda yerel çalışır, çalışmak
   için internet gerekmez (modeller kurulumda bir kez iner, haritada gösterme internet ister; metin yanıltmaz).
