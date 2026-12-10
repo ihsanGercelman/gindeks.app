@@ -221,8 +221,6 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 }
 @media (max-width: 760px) { .gruplar { grid-template-columns: 1fr; } }
 @media (max-width: 640px) {
-  .ust nav { display: none; }
-  .ust .dugme { margin-left: auto; }
   .ozellik-izgara, .adimlar, .fiyatlar { grid-template-columns: 1fr; }
   .pullar { grid-template-columns: repeat(3, 1fr); }
   .bolum { padding-top: 72px; padding-bottom: 72px; }
@@ -270,3 +268,17 @@ svg.i { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-widt
 .indir-kart .magazalar { flex-direction: column; align-items: center; margin-top: 0; gap: 12px; }
 svg.i.dolu { fill: currentColor; stroke: none; width: 20px; height: 20px; }
 @media (max-width: 640px) { .indir-kartlar { grid-template-columns: 1fr; } }
+
+/* Dil seçici (İhsan, 2026-12-10: site Gindeks'in 8 dilinde); seçim js/dil.js'de hatırlanır */
+.dil-secici { font: inherit; font-size: 14px; color: var(--yazi); background: var(--yuzey); border: 1px solid var(--cizgi);
+  border-radius: 12px; padding: 7px 10px; cursor: pointer; }
+.dil-secici:hover { border-color: var(--mavi-acik); }
+.ust .dil-secici { margin-left: -8px; }
+.yakinda-dil { position: absolute; top: 20px; right: 24px; z-index: 1; }
+.diller .dil-adlari { margin-top: 14px; }
+/* Uzun dillerde (Almanca, Fransızca) üst menü dar ekranda logoya dayanmasın */
+.logo-baglanti { flex: none; }
+@media (max-width: 1180px) { .ust { gap: 20px; } .ust nav { gap: 18px; } }
+@media (max-width: 980px) { .ust nav { display: none; } .ust .dil-secici { margin-left: auto; } .ust .dil-secici + .dugme { margin-left: 0; } }
+/* Çok dar ekranda üst çubukta yazı logosu ve dil seçici kalır; indirme düğmesi hemen altta kahramanda var */
+@media (max-width: 480px) { .ust .dugme { display: none; } }

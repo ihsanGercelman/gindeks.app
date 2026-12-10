@@ -4,7 +4,7 @@ Gindeks masaüstü (`C:\_CC\Uygulamalar\gindeks`) ve Gindeks Mobil (`C:\_CC\Uygu
 web sitesi; hedef adres gindeks.app. Klasör `C:\_CC\Uygulamalar\gindeks.app`, GitHub deposu `ihsanGercelman/gindeks.app`.
 Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucuya kopyalar): `index.html` (şimdilik yalnız
 "Çok yakında" sayfası; İhsan, 2026-12-10), `anasayfa.html` (asıl ana sayfa, İhsan bununla dener), `gizlilik.html`,
-`css/site.css`, `js/site.js`, `img/`. Proje dosyaları (bu dosya vb.) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS, derleme yok.
+`css/site.css`, `js/metinler.js` (bütün metinler), `js/dil.js`, `js/site.js`, `img/`. Proje dosyaları (bu dosya vb.) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS, derleme yok.
 
 ## Modeller (İhsan, 2026-12-10)
 - Masaüstü Gindeks benzerlik, cümleyle arama ve yüz tanıma modellerini `https://gindeks.app/modeller/`den indirir
@@ -31,6 +31,20 @@ Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucu
   slayt çerçeveli pullar, kurdele, kırmızı konum iğnesi).
 - Terimler uygulamalarla aynı: arama sözü (söz), seçki, indeksle, görsel, kişi. Sitede "kurdele" denmez, "görsel
   notları" denir (İhsan, 2026-12-10; çizimdeki `.kurdele` yalnız iç sınıf adı).
+
+## Dil desteği (İhsan, 2026-12-10; üç projede ortak, ölçüm ayrıntısı masaüstü CLAUDE.md'de)
+- Gindeks ailesi yalnız 8 dilde çalışır: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce,
+  Çince (basit). Site de yalnız bu dillerdedir; yeni dil ancak uygulamalara eklenince siteye eklenir.
+- Açılış dili: ziyaretçinin seçtiği (`localStorage` `gindeks-dil`), yoksa tarayıcı dili (ilk uyan tercih), o da 8'den
+  biri değilse İngilizce. Geleneksel Çince (zh-TW/HK/Hant) basit Çince sayılmaz. Üst çubukta (çok yakında sayfasında
+  sağ üstte) dil seçici hep görünür.
+- Metinler tek yerde: `www/js/metinler.js` (`DILLER`, `METINLER`; her dilde bütün anahtarlar). Sayfalar metin
+  taşımaz, `data-m="anahtar"` (içerik) ve `data-m-<öznitelik>="anahtar"` (alt, content, aria-label) ile bağlanır;
+  `www/js/dil.js` doldurur. Yeni metin sekiz dile birden eklenir.
+- Ana sayfada "8 dilde çalışır" kutusu: arayüz, yapay zekânın yazdığı başlık/açıklama/arama sözleri ve cümleyle arama
+  bu dillerde çalışır; teknik ölçüm yazılmaz.
+- `gizlilik.html` şimdilik yalnız Türkçe (kaynağı `gizlilik.json` Türkçe); çevirisi ayrı iş. Başlık görseli
+  (`img/baslik.webp`, "Görsel indeks") Türkçe bir görseldir, dillere göre sürümü yok (mağaza rozetleri dilden bağımsız).
 
 ## İçerik
 - `gizlilik.html` elle düzenlenmez: masaüstü deposundaki `gindeks/gizlilik.json`'dan `py -3 araclar/gizlilik_yay.py`
