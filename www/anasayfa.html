@@ -18,6 +18,7 @@
     <a href="#mobil">Mobil</a>
     <a href="#fiyat">Fiyat</a>
     <a href="#sss">SSS</a>
+    <a href="#gereksinimler">Gereksinimler</a>
   </nav>
   <a class="dugme kucuk" href="#indir">İndir</a>
 </header>
@@ -235,7 +236,64 @@
     <details><summary>Harici disklerdeki görseller ne olur?</summary>
       <p>Disk takılı değilken de bilgileri Gindeks'te durur, aranır ve gezilir; disk takılınca görselin kendisi açılır.</p></details>
     <details><summary>Hangi cihazlarda çalışır?</summary>
-      <p>Masaüstü Gindeks Windows ve Mac'te, Gindeks Mobil Android ve iOS telefon ve tabletlerde çalışır.</p></details>
+      <p>Masaüstü Gindeks Windows ve Mac'te, Gindeks Mobil Android ve iOS telefon ve tabletlerde çalışır. Ayrıntılar <a href="#gereksinimler">Sistem gereksinimleri</a> bölümünde.</p></details>
+  </div>
+</section>
+
+<section id="gereksinimler" class="bolum">
+  <div class="bolum-bas">
+    <span class="etiket">Sistem gereksinimleri</span>
+    <h2>Hangi cihazda çalışır?</h2>
+  </div>
+  <div class="gereksinimler">
+    <div class="gereksinim">
+      <h3>Windows</h3>
+      <dl>
+        <dt>Sistem</dt><dd>Windows 10 (22H2) ya da Windows 11, 64 bit</dd>
+        <dt>İşlemci</dt><dd>64 bit (x64); 4 çekirdek ve üstü önerilir</dd>
+        <dt>Bellek</dt><dd>En az 8 GB; görsel analiz için 16 GB önerilir</dd>
+        <dt>Ekran kartı</dt><dd>Görsel analiz için 8 GB ve üstü belleği olan NVIDIA ya da AMD ekran kartı önerilir</dd>
+        <dt>Disk</dt><dd>Program ve modeller için ~1 GB, görsel analiz için ~10 GB daha; ayrıca arşivin küçük resimleri</dd>
+      </dl>
+    </div>
+    <div class="gereksinim">
+      <h3>Mac</h3>
+      <dl>
+        <dt>Sistem</dt><dd>macOS 14 Sonoma ya da sonrası</dd>
+        <dt>İşlemci</dt><dd>Apple Silicon (M1 ve sonrası) önerilir; Intel işlemcili Mac'te görsel analiz yavaştır</dd>
+        <dt>Bellek</dt><dd>En az 8 GB; görsel analiz için 16 GB önerilir</dd>
+        <dt>Disk</dt><dd>Program ve modeller için ~1 GB, görsel analiz için ~10 GB daha; ayrıca arşivin küçük resimleri</dd>
+      </dl>
+    </div>
+    <div class="gereksinim">
+      <h3>Android</h3>
+      <dl>
+        <dt>Sistem</dt><dd>Android 7.0 ya da sonrası</dd>
+        <dt>Cihaz</dt><dd>Telefon ve tablet</dd>
+        <dt>Bellek</dt><dd>4 GB ve üstü önerilir</dd>
+        <dt>Depolama</dt><dd>Cümleyle arama modelleri için ~250 MB (ilk kullanımda iner)</dd>
+      </dl>
+    </div>
+    <div class="gereksinim">
+      <h3>iOS</h3>
+      <dl>
+        <dt>Sistem</dt><dd>iOS 15 / iPadOS 15 ya da sonrası</dd>
+        <dt>Cihaz</dt><dd>iPhone ve iPad</dd>
+        <dt>Bellek</dt><dd>4 GB ve üstü önerilir</dd>
+        <dt>Depolama</dt><dd>Cümleyle arama modelleri için ~250 MB (ilk kullanımda iner)</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="hiz-notu">
+    <div class="ozellik-simge buyuk"><svg class="i"><use href="#i-yildizli"/></svg></div>
+    <div>
+      <h3>Yapay zekâyla indekslemenin hızı donanıma bağlıdır</h3>
+      <p>Görsel analiz (başlık, açıklama ve arama sözlerini yazan yapay zekâ) bilgisayarında yerel çalışır; hızını işlemci,
+        bellek ve ekran kartı belirler. 8 GB belleği olan bir NVIDIA ekran kartında görsel başına yaklaşık 3 saniye sürer,
+        1.000 görsel bir saatin altında biter. Ekran kartı olmayan bilgisayarda aynı iş kat kat uzar.</p>
+      <p>Görsel özeti, yüz tanıma ve cümleyle arama daha hafiftir, her bilgisayarda çalışır. İndeksleme arka planda sürer;
+        durdurup kaldığı yerden sürdürebilirsin. Telefonda indeksleme hızı telefonun işlemcisine bağlıdır.</p>
+    </div>
   </div>
 </section>
 
