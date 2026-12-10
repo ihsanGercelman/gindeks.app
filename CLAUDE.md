@@ -70,7 +70,7 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
   kilitlenmez; dosyaya yazılır, dışa aktarılır. Pro alınınca kaldığı yerden sürer.
 - Ücretsiz (deneme sonrası da): hızlı indeksleme, klasör izleme; görsel analiz ve yüz tanıma günde 10 görsel; arama
   (söz, cümle, benzer); seçki, yıldız, görsel notları, not; elle düzenleme; dosyaya yazma; dışa aktarma; ekranda gösteri.
-  Telefonda kendi galerisi, seçkileri, benzer görsel ve cihazda cümleyle arama her zaman ücretsiz.
+  Telefonda kendi galerisi, seçkileri, benzer görsel, cihazda cümleyle arama ve düzenleyici (kırp, ışık, renk, efekt) her zaman ücretsiz.
 - Yalnız Pro: sınırsız görsel analiz ve yüz tanıma; Düzenleyicide kaydetme; otomatik yedekleme (İhsan, 2026-12-10; deneme bitince durur, elle yedekleme ve yedekten dönüş ücretsiz kalır); gösteri videosu; an geçişi (timelapse)
   videosu; yıldız izi görseli ve videosu; HDR; panorama; masaüstü–telefon bağlantısı.
 - Lisans tek bilgisayara bağlıdır, bilgisayar değişince telefondan taşınır (fiyat bölümünde belirtilir).
