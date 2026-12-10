@@ -27,7 +27,7 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 - Üst bant ve koyu kutular açılış panosundan (`img/pano.webp`, İhsan'ın verdiği tanıtım görseli): gece mavisi zemin,
   harita ızgarası, ince dalga çizgileri, altın yay. Panonun yalnız sağdaki görsel yığını gösterilir (yazılı yarısı kırpılır).
 - Üst banttaki "Gindeks / Görsel indeks" başlığı İhsan'ın verdiği görseldir (`img/baslik.webp`, saydam zeminli,
-  altın yay dahil); CSS ile yeniden çizilmez. Koyu zeminli eski sürüm üst bandın rengini tutmadığı için bırakıldı.
+  altın yay dahil); CSS ile yeniden çizilmez. Altında panodaki alt başlık yazıyla durur (`k.alt`, `.alt-baslik`; İhsan, 2026-12-10). Koyu zeminli eski sürüm üst bandın rengini tutmadığı için bırakıldı.
 - Ana sayfada bir ekran aşağı inilince sağ altta yuvarlak "Başa dön" düğmesi çıkar (İhsan, 2026-12-10; telefonda üst
   menü gizli olduğu için özellikle gerekli); basınca adresteki bölüm işareti de silinir.
 - Simge `img/icon.png` (Gindeks Mobil `www/img/icon.png` ile aynı).
