@@ -25,8 +25,9 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
   denendi). Ülke adresten o an bulunur: `www/indir/ulke/ip4.bin`, `ip6.bin` (DB-IP IP to Country Lite, CC BY 4.0;
   `araclar/ulke_verisi_hazirla.py` üretir, ayda bir yenilenebilir). `sayac/` ve `ulke/` `.htaccess` ile okunamaz.
   Sunucuya kopyalarken `indir/sayac/sayac.json` silinmez, üzerine yazılmaz: sayılar orada birikir. Sayılar
-  `indir/sayim.php?k=<anahtar>` ile görülür (Windows | Mac | Toplam | Güncelleme; toplam, ay ay, ülke, sürüm, son 60
-  gün; noindex, robots.txt'te /indir/ kapalı); anahtarın yalnız SHA-256 özeti kodda, anahtar İhsan'da.
+  `indir/sayim.php?k=<anahtar>` ile görülür: İndirmeler (Windows | Mac | Toplam; toplam, ay ay, ülke, sürüm, son 60
+  gün) ve ayrı Güncellemeler bölümü (İhsan, 0.1.23: toplam, sürüm, ülke, her sürüm için ülke başına, ay ay; sürüm
+  Gindeks'in güncellendiği yeni sürüm, `sayac.json` → `guncelleme_ulke`); 0 olan satır yazılmaz; noindex, robots.txt'te /indir/ kapalı); anahtarın yalnız SHA-256 özeti kodda, anahtar İhsan'da.
 
 ## Tasarım (2026-12-09)
 - Koyu tema (İhsan, 2026-12-09): bütün sayfaların zemini `#091f3c`, yazılar beyaz. Vurgu renkleri Gindeks Mobil'den

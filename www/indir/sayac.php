@@ -3,7 +3,8 @@
 // sonra yayımlanan kurucuya yönlendirilir. Hangi kurucunun yayımlandığını <platform> sürüm dosyası söyler
 // (masaüstünün paket betikleri üretir, kurucuyla buraya koyar). Yalnız sayı tutulur (toplam, ay, gün, sürüm, ülke;
 // platform ve tür başına); indirenin adresi ya da kimliği saklanmaz (gizlilik politikası). Ülke adresten o an
-// bulunur (ulke/, DB-IP verisi). ?guncelleme=<sürüm>: Gindeks'in kendi güncellemesi, yeni indirmeden ayrı sayılır.
+// bulunur (ulke/, DB-IP verisi). ?guncelleme=<sürüm>: Gindeks'in kendi güncellemesi, yeni indirmeden ayrı sayılır;
+// güncellemede ayrıca sürüm × ülke (guncelleme_ulke).
 // Aynı anda gelen indirmeler sayıyı bozmaz: dosya kilitli (flock) okunup yazılır, öbürü kilidi bekler.
 
 // adresin ülkesi: ulke/ip4.bin ya da ip6.bin'de ikili arama (kayıt: başlangıç + 2 harf; ulke_verisi_hazirla.py)
@@ -67,6 +68,11 @@ function indir(string $platform, string $surum_dosyasi, string $uzanti): void
                     'surum' => (string)$bilgi['surum'], 'ulke' => ulke((string)($_SERVER['REMOTE_ADDR'] ?? ''))];
         foreach ($gruplar as $grup => $anahtar) {
             $s[$grup][$anahtar][$platform][$tur] = ($s[$grup][$anahtar][$platform][$tur] ?? 0) + 1;
+        }
+        if ($tur === 'guncelleme') {  // hangi sürüme hangi ülkeden kaç güncelleme (İhsan, 0.1.23)
+            $d = &$s['guncelleme_ulke'][$gruplar['surum']][$gruplar['ulke']][$platform][$tur];
+            $d = ($d ?? 0) + 1;
+            unset($d);
         }
         ftruncate($f, 0);
         rewind($f);
