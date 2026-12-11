@@ -16,6 +16,12 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 - Model dosyaları git'e konmaz (`metin.onnx` 135 MB, GitHub sınırı 100 MB): `py -3 araclar/modelleri_al.py` asıl
   kaynaklarından indirip SHA-256 ile denetler. Model değişirse betikteki adres ve özet, uygulamadaki ad birlikte değişir.
 - Sunucuya `www/` kopyalanırken `modeller/` de gider; gitmezse yeni kurulumlarda modeller inmez.
+- Windows kurucusu (İhsan, 0.1.18): `www/indir/` altında `Gindeks_Kurulum_<sürüm>.exe` ve `surum.json` (masaüstünün
+  `paket/derle.ps1`'i koyar; git dışı). İndirme düğmesi `indir/windows.php`: sayar, yayımlanan kurucuya yönlendirir.
+  Masaüstü uygulaması yeni sürümü `indir/surum.json`'dan öğrenir, `windows.php?guncelleme=<sürüm>` ile indirir (ayrı
+  sayılır). Sayılar `www/indir/sayac/sayac.json`'da (gün, sürüm, tür; adres ya da kimlik yok; `.htaccess` ile
+  okunamaz). Sunucuya kopyalarken `indir/sayac/sayac.json` silinmez, üzerine yazılmaz: sayılar orada birikir.
+  Sayılar `indir/sayim.php?k=<anahtar>` ile görülür; anahtarın yalnız SHA-256 özeti kodda, anahtar İhsan'da.
 
 ## Tasarım (2026-12-09)
 - Koyu tema (İhsan, 2026-12-09): bütün sayfaların zemini `#091f3c`, yazılar beyaz. Vurgu renkleri Gindeks Mobil'den

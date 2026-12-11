@@ -4,3 +4,7 @@ www/modeller/**/*.json
 www/modeller/**/*.safetensors
 *.part
 www/modeller/OllamaSetup.exe
+# Kurucu ve sürüm bilgisi masaüstü paket/derle.ps1'den gelir (yayımlanan sürüm); sayaç sunucuda tutulur
+www/indir/Gindeks_Kurulum_*.exe
+www/indir/surum.json
+www/indir/sayac/sayac.json
