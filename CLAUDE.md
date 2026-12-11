@@ -87,7 +87,7 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 - Ücretsiz (deneme sonrası da): hızlı indeksleme, klasör izleme; görsel analiz ve yüz tanıma günde 10 görsel; arama
   (söz, cümle, benzer); seçki, yıldız, görsel notları, not; elle düzenleme; dosyaya yazma; dışa aktarma; ekranda gösteri.
   Telefonda kendi galerisi, seçkileri, benzer görsel, cihazda cümleyle arama ve düzenleyici (kırp, ışık, renk, efekt) her zaman ücretsiz.
-- Yalnız Pro: sınırsız görsel analiz ve yüz tanıma; Düzenleyicide kaydetme; otomatik yedekleme (İhsan, 2026-12-10; deneme bitince durur, elle yedekleme ve yedekten dönüş ücretsiz kalır); gösteri videosu; an geçişi (timelapse)
+- Yalnız Pro: sınırsız görsel analiz ve yüz tanıma; Düzenleyicide kaydetme; otomatik yedekleme (İhsan, 2026-12-10; deneme bitince durur, elle yedekleme ve yedekten dönüş ücretsiz kalır); gösteri videosu; akan zaman
   videosu; yıldız izi görseli ve videosu; HDR; panorama; masaüstü–telefon bağlantısı.
 - Lisans tek bilgisayara bağlıdır, bilgisayar değişince telefondan taşınır (fiyat bölümünde belirtilir).
 - Telefon bağlantısı (İhsan, 2026-12-10): deneme (60 gün, ilk indekslemeyle başlar) bitince Pro'su olmayan telefon bilgisayara
@@ -102,8 +102,7 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 - Ana sayfanın içeriği masaüstü oturumunun çıkardığı olanak ve fayda listesine dayanır (İhsan, 2026-12-10). En güçlü
   vurgu gizliliktir (kahramanın hemen altında): dışarıya veri gitmez, yapay zekâ bilgisayarda yerel çalışır, çalışmak
   için internet gerekmez (modeller kurulumda bir kez iner, haritada gösterme internet ister; metin yanıltmaz).
-  Üretim araçları açık adlarıyla yazılır (HDR, Panorama, Yıldız izi fotoğrafı, Yıldız izi ve normal an geçişi
-  (timelapse) videoları, Görsel gösterisi videoları). Kopyaları bulma ile esnek harici disk ayrı faydalardır.
+  Üretim araçları açık adlarıyla yazılır (HDR, Panorama, Yıldız izi fotoğrafı, Yıldız izi ve normal akan zaman videoları, Görsel gösterisi videoları). Kopyaları bulma ile esnek harici disk ayrı faydalardır.
   Başka ürün adı (Photoshop, Lightroom, Bridge, Camera Raw…) geçmez. Düzenlemede iddia yoktur (İhsan, 2026-12-11):
   iddiamız indeksleme ve arşiv yönetimidir, düzenleme bonustur; "tam uyum", "aynı biçimde açar" gibi sözler yazılmaz,
   düzenleme ve üretim yalnız araç olarak anılır. Ortak veri klasörü ve çok kullanıcılı çalışma tanıtılmaz.
