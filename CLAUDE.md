@@ -92,8 +92,9 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
   için internet gerekmez (modeller kurulumda bir kez iner, haritada gösterme internet ister; metin yanıltmaz).
   Üretim araçları açık adlarıyla yazılır (HDR, Panorama, Yıldız izi fotoğrafı, Yıldız izi ve normal an geçişi
   (timelapse) videoları, Görsel gösterisi videoları). Kopyaları bulma ile esnek harici disk ayrı faydalardır.
-  Başka ürün adı (Photoshop, Lightroom, Bridge, Camera Raw…) geçmez; "popüler görsel düzenleyici yazılımlarla tam
-  uyum" denir. Ortak veri klasörü ve çok kullanıcılı çalışma tanıtılmaz.
+  Başka ürün adı (Photoshop, Lightroom, Bridge, Camera Raw…) geçmez. Düzenlemede iddia yoktur (İhsan, 2026-12-11):
+  iddiamız indeksleme ve arşiv yönetimidir, düzenleme bonustur; "tam uyum", "aynı biçimde açar" gibi sözler yazılmaz,
+  düzenleme ve üretim yalnız araç olarak anılır. Ortak veri klasörü ve çok kullanıcılı çalışma tanıtılmaz.
 - Ana sayfa yayımlanmış ürün gibi yazılır (İhsan, 2026-12-10): masaüstü Windows ve Mac, mobil Google Play ve
   App Store'da; metinlerde "yakında" yoktur.
 - Yayına dek (İhsan, 2026-12-10) indirme düğmeleri ve mağaza rozetleri "Çok yakında" panelini açar (`data-yakinda`
