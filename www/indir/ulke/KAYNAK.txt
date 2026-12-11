@@ -1,0 +1,2 @@
+IP Geolocation by DB-IP (https://db-ip.com) — IP to Country Lite, Creative Commons Attribution 4.0 (CC BY 4.0).
+ip4.bin / ip6.bin bu verinin araclar/ulke_verisi_hazirla.py ile sıkıştırılmış biçimidir.
