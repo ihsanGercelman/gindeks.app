@@ -1,5 +1,5 @@
 <?php
-// İndirme ve güncelleme sayıları (İhsan, 0.1.18; Windows/Mac, ay ve ülke 0.1.22; güncellemeler ayrı, sürüm × ülke 0.1.23): yalnız anahtarla açılır (sayim.php?k=…).
+// İndirme ve güncelleme sayıları (İhsan, 0.1.18; Windows/Mac, ay ve ülke 0.1.22; güncellemeler ayrı, sürüm × ülke 0.1.24): yalnız anahtarla açılır (sayim.php?k=…).
 // Anahtarın kendisi depoda yok, yalnız SHA-256 özeti; anahtar İhsan'da. Arama motorlarına kapalı (noindex,
 // robots.txt /indir/). Sayılar sayac.php'nin yazdığı sayac/sayac.json'dan: [grup][anahtar][platform][tür].
 const OZET = 'adcc8e6762e2ed83633b66d0b5784475f28a6fe52eb7cc97bac7fd42b5ca3a29';

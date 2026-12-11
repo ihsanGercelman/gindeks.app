@@ -69,7 +69,7 @@ function indir(string $platform, string $surum_dosyasi, string $uzanti): void
         foreach ($gruplar as $grup => $anahtar) {
             $s[$grup][$anahtar][$platform][$tur] = ($s[$grup][$anahtar][$platform][$tur] ?? 0) + 1;
         }
-        if ($tur === 'guncelleme') {  // hangi sürüme hangi ülkeden kaç güncelleme (İhsan, 0.1.23)
+        if ($tur === 'guncelleme') {  // hangi sürüme hangi ülkeden kaç güncelleme (İhsan, 0.1.24)
             $d = &$s['guncelleme_ulke'][$gruplar['surum']][$gruplar['ulke']][$platform][$tur];
             $d = ($d ?? 0) + 1;
             unset($d);
