@@ -81,7 +81,7 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 
 ## Gindeks Pro (İhsan, 2026-12-10; üç projede ortak, ayrıntı masaüstü CLAUDE.md'de)
 - Masaüstü ücretsiz; Pro tek seferlik, ömür boyu, yalnız mobil mağazalarda (App Store, Google Play) satılır, lisans
-  masaüstüne geçer. Deneme 60 gün tam özellik, ilk indekslemeyle başlar.
+  masaüstüne geçer. Deneme 0.x'te 90, 1.0'dan sonra 60 gün (İhsan, 2026-12-12; metinler.js fi.ucretsiz.l ve sss.9, 1.0'da 60'a döner) tam özellik, ilk indekslemeyle başlar.
 - Temel kural: kısıt yalnız yeni iş yapmaya konur. Yapılmış analizler, kişiler, seçkiler, notlar, sözler hiçbir zaman
   kilitlenmez; dosyaya yazılır, dışa aktarılır. Pro alınınca kaldığı yerden sürer.
 - Ücretsiz (deneme sonrası da): hızlı indeksleme, klasör izleme; görsel analiz ve yüz tanıma günde 10 görsel; arama
@@ -90,7 +90,7 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 - Yalnız Pro: sınırsız görsel analiz ve yüz tanıma; Düzenleyicide kaydetme; otomatik yedekleme (İhsan, 2026-12-10; deneme bitince durur, elle yedekleme ve yedekten dönüş ücretsiz kalır); gösteri videosu; akan zaman
   videosu; yıldız izi görseli ve videosu; HDR; panorama; masaüstü–telefon bağlantısı.
 - Lisans tek bilgisayara bağlıdır, bilgisayar değişince telefondan taşınır (fiyat bölümünde belirtilir).
-- Telefon bağlantısı (İhsan, 2026-12-10): deneme (60 gün, ilk indekslemeyle başlar) bitince Pro'su olmayan telefon bilgisayara
+- Telefon bağlantısı (İhsan, 2026-12-10): deneme (0.x'te 90, sonra 60 gün; ilk indekslemeyle başlar) bitince Pro'su olmayan telefon bilgisayara
   bağlanamaz; Pro'lu telefon bağlanır. Fiyat bölümündeki Pro listesinde bu belirtilir.
 - Sitede yeri fiyat bölümü (`fi.*`): Ücretsiz ve Pro listeleri bu karara uyar; karar değişince sekiz dilde birlikte güncellenir.
 
