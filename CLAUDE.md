@@ -1,7 +1,7 @@
 # Gindeks sitesi
 
 Gindeks masaüstü (`C:\_CC\Uygulamalar\gindeks`) ve Gindeks Mobil (`C:\_CC\Uygulamalar\gindeks-mobil`) uygulamalarını tanıtan
-web sitesi; hedef adres gindeks.app. Klasör `C:\_CC\Uygulamalar\gindeks-app`, GitHub deposu `ihsanGercelman/gindeks-app` (İhsan, 2026-12-12; önceki adı gindeks.app, alan adı gindeks.app değişmedi).
+web sitesi; hedef adres gindeks.app. Klasör `C:\_CC\Uygulamalar\gindeks-app`, GitHub deposu `ihsanGercelman/gindeks.app` (İhsan, 2026-12-12: klasörün adı gindeks-app, Mac'te de; depo adı ve alan adı gindeks.app kalır).
 Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucuya kopyalar). Sayfalar her dil için
 `www/<dil>/index.html` ana sayfasıdır (İhsan, 2026-12-10: geçici "Çok yakında" sayfası kaldırıldı, ana sayfa
 `index.html` oldu); kökteki `index.html` ziyaretçiyi diline gönderir. Ayrıca
