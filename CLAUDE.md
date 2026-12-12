@@ -38,7 +38,8 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
   bütün sayfalarda ve telefon çiziminde (uygulamadaki gibi) aynı.
 - Üst bant ve koyu kutular açılış panosundan (`img/pano.webp`, İhsan'ın verdiği tanıtım görseli): gece mavisi zemin,
   harita ızgarası, ince dalga çizgileri, altın yay. Panonun yalnız sağdaki görsel yığını gösterilir (yazılı yarısı kırpılır).
-- Üst banttaki "Gindeks / Görsel indeks" başlığı İhsan'ın verdiği görseldir (`img/baslik.webp`, saydam zeminli,
+- Üst banttaki "Gindeks / Görsel indeks" başlığı İhsan'ın verdiği görseldir, sayfanın dilinde (`img/baslik/<dil>.webp`;
+  şablonda `__DIL__`, İhsan 2026-12-12; alt yazısı ve sayfa başlığı görseldeki adla aynı: Image Index, Bildindex…; saydam zeminli,
   altın yay dahil); CSS ile yeniden çizilmez. Altında panodaki alt başlık yazıyla durur (`k.alt`, `.alt-baslik`; İhsan, 2026-12-10). Koyu zeminli eski sürüm üst bandın rengini tutmadığı için bırakıldı.
 - Ana sayfada bir ekran aşağı inilince sağ altta yuvarlak "Başa dön" düğmesi çıkar (İhsan, 2026-12-10; telefonda üst
   menü gizli olduğu için özellikle gerekli); basınca adresteki bölüm işareti de silinir.
@@ -65,14 +66,14 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
 - Sayfalar üretilir, elle düzenlenmez (SEO, İhsan 2026-12-10): şablon ya da metin değişince `node araclar/sayfalari_yay.js`
   çalıştırılır ve çıktısı (`www/<dil>/`, kök sayfaları, `sitemap.xml`) birlikte commit edilir. Betik her dil için içi dolu
   sayfa yazar (arama motorları JavaScript'siz görür): `lang`, başlık ve açıklama, `canonical`, sekiz dil ve x-default
-  `hreflang`, paylaşım önizlemesi (og/twitter; Türkçede yazılı `img/paylasim.jpg`, öbür dillerde yazısız
-  `img/paylasim-yazisiz.jpg`), ana sayfada uygulama bilgisi (schema.org SoftwareApplication, özellik listesi sayfadaki
+  `hreflang`, paylaşım önizlemesi (og/twitter; o dildeki açılış panosu `img/paylasim/<dil>.jpg`, 1200 × 630, büyük kart;
+  İhsan 2026-12-12), ana sayfada uygulama bilgisi (schema.org SoftwareApplication, özellik listesi sayfadaki
   başlıklardan). Eksik anahtar ya da doldurulmamış `data-m` betiği durdurur. Kök sayfaları İngilizce içerikli x-default'tur.
 - Dil seçici seçilen dili hatırlar ve o dildeki aynı sayfaya (aynı bölüme) geçer (`www/js/dil.js`).
 - Ana sayfada "8 dilde çalışır" kutusu: arayüz, yapay zekânın yazdığı başlık/açıklama/arama sözleri ve cümleyle arama
   bu dillerde çalışır; teknik ölçüm yazılmaz.
-- `gizlilik.html` şimdilik yalnız Türkçe (kaynağı `gizlilik.json` Türkçe); çevirisi ayrı iş. Başlık görseli
-  (`img/baslik.webp`, "Görsel indeks") Türkçe bir görseldir, dillere göre sürümü yok (mağaza rozetleri dilden bağımsız).
+- `gizlilik.html` şimdilik yalnız Türkçe (kaynağı `gizlilik.json` Türkçe); çevirisi ayrı iş. Başlık ve paylaşım görselleri
+  dile göredir (2026-12-12); `img/pano.webp` Türkçe panodur ama yalnız yazısız sağ yarısı göründüğü için tektir.
 
 ## Üç projenin bütünlüğü (İhsan, 2026-12-10, kural)
 - Gindeks, gindeks-mobil ve gindeks.app bir bütünün parçalarıdır ve tam uyumlu olmalıdır. Bu üç projeden birinde bir şey

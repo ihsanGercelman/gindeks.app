@@ -40,7 +40,7 @@ function seo(dil, s, kok) {
   if (!kok) satirlar.push(`<link rel="canonical" href="${adres(dil, s)}">`);
   for (const d of KODLAR) satirlar.push(`<link rel="alternate" hreflang="${DILLER.find(x => x[0] === d)[2]}" href="${adres(d, s)}">`);
   satirlar.push(`<link rel="alternate" hreflang="x-default" href="${adres('', s)}">`);
-  const gorsel = dil === 'tr' ? 'img/paylasim.jpg' : 'img/paylasim-yazisiz.jpg';
+  const gorsel = `img/paylasim/${dil}.jpg`; // açılış panosu, o dilde (İhsan, 2026-12-12)
   satirlar.push(
     `<meta property="og:type" content="website">`,
     `<meta property="og:site_name" content="Gindeks">`,
@@ -50,7 +50,7 @@ function seo(dil, s, kok) {
     `<meta property="og:image" content="${SITE + gorsel}">`,
     `<meta property="og:locale" content="${OG_YERI[dil]}">`,
     ...KODLAR.filter(d => d !== dil).map(d => `<meta property="og:locale:alternate" content="${OG_YERI[d]}">`),
-    `<meta name="twitter:card" content="${dil === 'tr' ? 'summary_large_image' : 'summary'}">`);
+    `<meta name="twitter:card" content="summary_large_image">`);
   if (s.uygulama) {
     // Arama motorları için uygulama bilgisi; özellik listesi sayfadaki özellik, gizlilik, üretim ve mobil başlıklarından
     const kalin = k => [...metin(dil, k).matchAll(/<b>(.*?)\.?<\/b>/g)].map(x => x[1]);
@@ -95,6 +95,8 @@ function uret(s, dil, kok) {
   h = h.replace(/(<(\w+)\b[^>]*?)\s+data-m="([^"]+)"([^>]*>)<\/\2>/g, (_, bas, etiket, k, son) => bas + son + metin(dil, k) + '</' + etiket + '>');
   // Öznitelikler: data-m-alt="k" → alt="…"
   h = h.replace(/\sdata-m-([a-z-]+)="([^"]+)"/g, (_, oz, k) => ` ${oz}="${kacir(yaziya(metin(dil, k)))}"`);
+  // dile göre görseller (başlık görseli; İhsan, 2026-12-12): şablonda __DIL__
+  h = h.replace(/__DIL__/g, dil);
   if (/data-m/.test(h)) throw new Error(`${s.sablon}: doldurulmamış data-m kaldı`);
   // Dil seçici: bayraklı liste (İhsan, 2026-12-10: dil adının başında bayrak; <select> görsel taşımaz); her bağlantı o dildeki aynı sayfaya gider
   const bayrak = k => `<img class="bayrak" src="img/bayrak/${k}.svg" alt="">`;
