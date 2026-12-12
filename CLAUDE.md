@@ -1,7 +1,7 @@
 # Gindeks sitesi
 
 Gindeks masaüstü (`C:\_CC\Uygulamalar\gindeks`) ve Gindeks Mobil (`C:\_CC\Uygulamalar\gindeks-mobil`) uygulamalarını tanıtan
-web sitesi; hedef adres gindeks.app. Klasör `C:\_CC\Uygulamalar\gindeks.app`, GitHub deposu `ihsanGercelman/gindeks.app`.
+web sitesi; hedef adres gindeks.app. Klasör `C:\_CC\Uygulamalar\gindeks-app`, GitHub deposu `ihsanGercelman/gindeks-app` (İhsan, 2026-12-12; önceki adı gindeks.app, alan adı gindeks.app değişmedi).
 Yayımlanan site yalnız `www/` klasörüdür (İhsan içini olduğu gibi sunucuya kopyalar). Sayfalar her dil için
 `www/<dil>/index.html` ana sayfasıdır (İhsan, 2026-12-10: geçici "Çok yakında" sayfası kaldırıldı, ana sayfa
 `index.html` oldu); kökteki `index.html` ziyaretçiyi diline gönderir. Ayrıca
@@ -76,7 +76,7 @@ dosya, `kaynak/`, `araclar/`) kökte durur, `www/`e konmaz. Düz HTML/CSS/JS.
   dile göredir (2026-12-12); `img/pano.webp` Türkçe panodur ama yalnız yazısız sağ yarısı göründüğü için tektir.
 
 ## Üç projenin bütünlüğü (İhsan, 2026-12-10, kural)
-- Gindeks, gindeks-mobil ve gindeks.app bir bütünün parçalarıdır ve tam uyumlu olmalıdır. Bu üç projeden birinde bir şey
+- Gindeks, gindeks-mobil ve gindeks-app (site) bir bütünün parçalarıdır ve tam uyumlu olmalıdır. Bu üç projeden birinde bir şey
   istendiğinde diğer ikisine etkisine bakılır; gereken değişiklik üçünde birlikte yapılır (kod, protokol, metin, site) ve
   üç depo birlikte commit + push edilir. Etkilenmeyen proje için bunu teslimde kısaca söylemek yeter.
 
